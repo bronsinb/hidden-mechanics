@@ -428,5 +428,20 @@
   "youtube_id": "pLnH5FKmXWw",
   "video_url": "https://youtube.com/shorts/pLnH5FKmXWw",
   "uploaded_at": "2026-11-28T03:51:30Z"
+ },
+ {
+  "n": 25,
+  "slug": "card_payment_flow",
+  "title": "What Happens When You Click Buy? 💳 #shorts",
+  "topic": "What happens when you click Buy: card authorization round trip, holds and settlement (Cyber Monday)",
+  "category": "money tech",
+  "date": "2026-11-28",
+  "video": "videos/hidden_mechanics_25_card_payment_flow.mp4",
+  "publish_at": "2026-11-30T10:00:00-08:00",
+  "sources": [
+   "https://worldpay.com/en/insights/articles/how-a-payment-transaction-is-processed",
+   "https://www.americanexpress.com/en-us/credit-cards/credit-intel/credit-card-processing/"
+  ],
+  "status": "ready"
  }
 ]

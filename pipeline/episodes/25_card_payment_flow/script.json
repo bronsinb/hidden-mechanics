@@ -1,0 +1,14 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lines": [
+    {"id": "hook",    "text": "It's Cyber Monday. You tap buy, and seconds later it says approved. Here's the round trip your card just took."},
+    {"id": "proc",    "text": "First, the store sends your card details to its payment processor."},
+    {"id": "network", "text": "The processor forwards the request to your card network, like Visa or Mastercard."},
+    {"id": "issuer",  "text": "The network routes it to the bank that issued your card, which checks that the card is valid and you have the funds or credit."},
+    {"id": "reply",   "text": "The answer races back the same way: approved or declined, all in a few seconds."},
+    {"id": "hold",    "text": "But no money has moved yet. Your bank just places a hold. The actual transfer, called settlement, typically lands one to three business days later."},
+    {"id": "pending", "text": "That's why purchases show as pending."},
+    {"id": "cta",     "text": "Follow Hidden Mechanics for more."}
+  ]
+}

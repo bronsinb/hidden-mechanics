@@ -1,0 +1,6 @@
+{
+  "title": "What Happens When You Click Buy? 💳 #shorts",
+  "description": "It's Cyber Monday. You tap Buy and seconds later it says approved. Here's the round trip your card just took: the store sends your card details to its payment processor, which forwards the request over your card network (like Visa or Mastercard) to the bank that issued your card. Your bank checks that the card is valid and that you have the funds or credit, and the answer, approved or declined, races back the same way in a few seconds. But no money has moved yet: your bank places a hold, and the actual transfer, settlement, typically lands one to three business days later. That's why purchases show as pending.\n\nFollow Hidden Mechanics for more everyday engineering, explained in under a minute.\n\n#CyberMonday #payments #creditcard #fintech #howitworks #shorts",
+  "tags": ["Cyber Monday", "how credit card payments work", "card authorization", "payment processing", "Visa", "Mastercard", "pending transaction", "settlement", "fintech", "how it works"],
+  "sources": ["https://worldpay.com/en/insights/articles/how-a-payment-transaction-is-processed", "https://www.americanexpress.com/en-us/credit-cards/credit-intel/credit-card-processing/"]
+}
