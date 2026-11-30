@@ -57,7 +57,27 @@ Bronsin's Chrome (Claude in Chrome, signed into the channel) is only a **fallbac
 
 ## 6. Save and publish (cloud, via GitHub Actions)
 - Copy `EP/upload.mp4` to `/home/claude/hidden-mechanics/videos/hidden_mechanics_NN_slug.mp4`.
-- Pick the publish time: 10:00 AM America/Los_Angeles on the first day that has no episode yet = the day after the latest `publish_at` in episodes.json, never earlier than the next 10:00 AM from now. Write it as RFC3339 with the right offset (`-08:00` in winter, `-07:00` in summer), e.g. `2026-11-08T10:00:00-08:00`. This keeps a one-day buffer, so one missed run doesn't leave a gap.
+- Pick the publish **date**: the first day that has no episode yet = the day after the latest `publish_at` in episodes.json (one-day buffer, so one missed run doesn't leave a gap).
+- Pick the publish **time** from this weekday table (since Dec 2026, from industry-wide research, not channel data). Times are US Eastern, where most of the US audience lives (ET plus CT is roughly 80% of the US):
+
+  | Day | Post at (ET) | = PT |
+  |---|---|---|
+  | Mon | 7:00 PM | 4:00 PM |
+  | Tue | 7:00 PM | 4:00 PM |
+  | Wed | 6:00 PM | 3:00 PM |
+  | Thu | 6:00 PM | 3:00 PM |
+  | Fri | 3:00 PM | 12:00 PM |
+  | Sat | 6:00 PM | 3:00 PM |
+  | Sun | 6:00 PM | 3:00 PM |
+
+  How it was built (Nov 30, 2026): Buffer's study of 1.8M videos gives the top Shorts slot per day (Mon 8 PM, Tue 8 PM, Wed 7 PM, Thu 7 PM, Fri 4 PM, Sat 7 PM, Sun 7 PM). Each slot is moved 1 hour earlier, because vidIQ (80M Shorts) advises posting Shorts 60-90 minutes before the peak so the first test audience is in place when traffic peaks. PostEverywhere (6,500 Shorts, lift vs. each channel's own median) agrees on the Friday late-afternoon (best single hour Fri 5 PM, +42%) and Thursday/Saturday evening windows. Friday is the strongest day; Mon/Tue are the weakest. Timing is a modest lever (vidIQ: ~17% more 30-day views in Science & Tech between good and bad windows); the hook and retention matter more. Sources: https://buffer.com/resources/best-time-to-post-on-youtube/ · https://vidiq.com/blog/post/best-time-publish-video-youtube/ · https://posteverywhere.ai/blog/best-time-to-schedule-youtube-shorts
+- If that time is less than 1 hour from now, use the next day instead. Compute the RFC3339 string with zoneinfo so the daylight-saving offset is right:
+  ```python
+  from datetime import datetime, date; from zoneinfo import ZoneInfo
+  SLOT = {0: 19, 1: 19, 2: 18, 3: 18, 4: 15, 5: 18, 6: 18}   # weekday -> hour ET
+  d = date(2026, 12, 2); print(datetime(d.year, d.month, d.day, SLOT[d.weekday()], tzinfo=ZoneInfo("America/New_York")).isoformat())
+  # -> 2026-12-02T18:00:00-05:00
+  ```
 - Append the episode to `pipeline/episodes.json` with `"status": "ready"`:
   `{n, slug, title, topic, category, date, video: "videos/hidden_mechanics_NN_slug.mp4", publish_at, sources, status: "ready"}`
 - Commit the video, the episode folder (script.json, scenes.py, meta.json; generated files are gitignored), episodes.json and any engine changes in **one** commit, then `git push origin main`. The push of episodes.json starts the "Publish to YouTube" workflow, which uploads every `ready` entry with title/description/tags from meta.json, category Science & Technology, not made for kids, no synthetic media, scheduled with `publishAt`, and then commits the YouTube id/link back into episodes.json (`status: scheduled`).
@@ -84,9 +104,9 @@ Bronsin's Chrome (Claude in Chrome, signed into the channel) is only a **fallbac
     document.querySelector('tp-yt-paper-radio-button[name="VIDEO_HAS_ALTERED_CONTENT_NO"]').click();
     for (let i = 0; i < 3; i++) { document.querySelector('ytcp-uploads-dialog #next-button').click(); await new Promise(r => setTimeout(r, 1500)); }
     ```
-  - On Visibility, confirm "Checks complete. No issues found." Expand Schedule ("Click to expand"), set the date, set time "10:00 AM" (focus the time input, select, `execCommand('insertText', false, '10:00 AM')`), pick the "Los Angeles" time zone from its dropdown, zoom to confirm, click **Schedule**. The confirmation dialog shows the `youtube.com/shorts/<id>` link. Close the tab.
+  - On Visibility, confirm "Checks complete. No issues found." Expand Schedule ("Click to expand"), set the date, set the slot time from the step 6 table (PT column, e.g. "3:00 PM": focus the time input, select, `execCommand('insertText', false, '3:00 PM')`), pick the "Los Angeles" time zone from its dropdown, zoom to confirm, click **Schedule**. The confirmation dialog shows the `youtube.com/shorts/<id>` link. Close the tab.
 
 ## 7. Log and notify
 - episodes.json is updated by the workflow (or, after a Chrome fallback upload, set `status: scheduled`, `youtube_id`, `video_url` yourself and push).
-- Notify Bronsin with a push notification (PushNotification tool): "Short #N scheduled: <title> - goes live <time>. <link>". If a step failed, say which step and what's needed.
+- Notify Bronsin with a push notification (PushNotification tool): "Short #N scheduled: <title> - goes live <weekday> <time> PT. <link>". If a step failed, say which step and what's needed.
 - If push isn't available, or the failure means the short can't go out today, also email benyaminbronsin@gmail.com from the connected Gmail with the same message (subject starts with "Hidden Mechanics:").
