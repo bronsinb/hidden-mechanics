@@ -15,6 +15,7 @@ Bronsin's Chrome (Claude in Chrome, signed into the channel) is only a **fallbac
 
 ## 0. Preflight: look at what's working
 - Snapshot view counts: `gh api -X POST repos/bronsinb/hidden-mechanics/actions/workflows/publish.yml/dispatches -f ref=main -f 'inputs[mode]=stats'`, wait for the run, `git pull`, then read the newest entry in `pipeline/stats.json` (views, likes, and, once Bronsin re-authorizes with analytics access, average % viewed per short).
+- Baseline before the new format (Nov 30): viewers watched ~50% on average (~20-25 s of 45-50 s shorts); the two best shorts held 69-81%, the worst 31-39%. Goal for the new format: average viewed 70%+. Watch-time data lags YouTube by ~1-2 days.
 - Shorts get almost all their views in the first 48 hours, so compare shorts at the same age. Note which topics/hooks beat the channel median and lean today's choice toward them; drop angles that keep landing at the bottom.
 - Everything else happens in the cloud. (Chrome is only needed if the API upload fails, see 6.)
 
