@@ -209,7 +209,8 @@ def hook_title(c, t, line1, line2, end_t):
     """Two-line title card for the hook (white line, yellow line), fades out at end_t."""
     ha = 1 - ease(pr(t, end_t - 0.1, 0.4))
     if ha <= 0: return
-    t1 = back(pr(t, 0.05, 0.45)); t2 = back(pr(t, 0.25, 0.45))
+    # on screen from the very first frame (no fade/pop-in): a quick 8% settle instead
+    t1 = 1.08 - 0.08 * eout(pr(t, 0.0, 0.3)); t2 = 1.08 - 0.08 * eout(pr(t, 0.05, 0.3))
     c.save(); c.translate(540, 250); safe_scale(c, t1, t1)
     text(c, line1, 0, 0, 74, WHITE, "black", a=ha); c.restore()
     c.save(); c.translate(540, 345); safe_scale(c, t2, t2)

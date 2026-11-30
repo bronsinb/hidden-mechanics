@@ -82,11 +82,15 @@ def make(ep, cues=()):
     pad *= (0.8 + 0.2 * np.sin(2 * np.pi * 0.11 * t))
     pad /= np.abs(pad).max()
     beat = np.zeros(N)
-    for k, bt in enumerate(np.arange(0.3, total - 1.5, 0.5)):
+    looping = "cta" not in core.L          # new format: no outro, the short loops straight back to the start
+    for k, bt in enumerate(np.arange(0.0 if looping else 0.3, total - (0.2 if looping else 1.5), 0.5)):
         s = tone(55, 45, 0.25, 0.09)
         i = int(bt * SR)
         beat[i:i + len(s)] += s[: N - i] * (1.0 if k % 2 == 0 else 0.6)
-    music = (pad * 0.10 + beat * 0.07) * np.minimum(1, t / 0.8) * np.clip((total + 0.2 - t) / 1.5, 0, 1)
+    if looping:
+        music = (pad * 0.10 + beat * 0.07) * np.minimum(1, t / 0.05) * np.clip((total + 0.2 - t) / 0.25, 0, 1)
+    else:
+        music = (pad * 0.10 + beat * 0.07) * np.minimum(1, t / 0.8) * np.clip((total + 0.2 - t) / 1.5, 0, 1)
 
     for lid in core.IDS[1:]:
         add(core.S(lid) - 0.15, whoosh(), 0.10)

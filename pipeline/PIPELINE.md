@@ -2,7 +2,7 @@
 
 Channel: Hidden Mechanics (@Hidden.Mechanics.Channel), YouTube channel ID UCqTSZ70ZSh30bof-sx5kROQ.
 Niche: everyday engineering and tech explained (cars, phones, planes, appliances, buildings, the internet...).
-Format: vertical 1080x1920, 30 fps, 45-60 s, animated explainer, AI narration, word-by-word captions, branded outro.
+Format (since Dec 2026, built for retention): vertical 1080x1920, 30 fps, **25-35 s**, animated explainer, AI narration, word-by-word captions, **no outro: the last line flows back into the first so the short loops**.
 Owner: Bronsin (benyaminbronsin@gmail.com). Claude runs the channel and publishes one short per day.
 
 Home of everything: GitHub repo **bronsinb/hidden-mechanics** (public). Attach it with `add_repo` (owner bronsinb, repo hidden-mechanics, access push) and clone to `/home/claude/hidden-mechanics`.
@@ -13,8 +13,10 @@ Home of everything: GitHub repo **bronsinb/hidden-mechanics** (public). Attach i
 Uploading is done by GitHub Actions (`.github/workflows/publish.yml` -> `pipeline/publish.py`) with the official YouTube Data API. It needs no Mac and no browser. Secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN are set in the repo (Bronsin set them; never ask for or print them).
 Bronsin's Chrome (Claude in Chrome, signed into the channel) is only a **fallback** uploader and for channel-page edits.
 
-## 0. Preflight
-- Nothing to check up front: the whole run happens in the cloud. (Chrome is only needed if the API upload fails, see 6.)
+## 0. Preflight: look at what's working
+- Snapshot view counts: `gh api -X POST repos/bronsinb/hidden-mechanics/actions/workflows/publish.yml/dispatches -f ref=main -f 'inputs[mode]=stats'`, wait for the run, `git pull`, then read the newest entry in `pipeline/stats.json` (views, likes, and, once Bronsin re-authorizes with analytics access, average % viewed per short).
+- Shorts get almost all their views in the first 48 hours, so compare shorts at the same age. Note which topics/hooks beat the channel median and lean today's choice toward them; drop angles that keep landing at the bottom.
+- Everything else happens in the cloud. (Chrome is only needed if the API upload fails, see 6.)
 
 ## 1. Set up the cloud workspace
 - `add_repo` bronsinb/hidden-mechanics (push), then `git clone --depth 1 https://github.com/bronsinb/hidden-mechanics /home/claude/hidden-mechanics`.
@@ -24,28 +26,32 @@ Bronsin's Chrome (Claude in Chrome, signed into the channel) is only a **fallbac
 ## 2. Pick today's topic
 - **First check `pipeline/calendar.json`.** Work out the publish date for this run (see step 6). If `slots` has an entry for that date, make that topic with its angle, and follow the rules of its series (e.g. `gta6_week`: no Rockstar assets, no unconfirmed claims about the game, GTA 6 in title/tags only for these episodes, not-affiliated line in the description). Otherwise pick a topic as below.
 - Read `episodes.json`; never repeat a topic or a close variant. Rotate categories (don't do cars twice in a row).
-- A good topic is a "wait, how does that work?" question about something people touch every day, with a satisfying mechanism and ideally a twist or surprising fact at the end. Examples of the bar: keyless entry + relay attacks; why plane windows are round + the Comet crashes + the tiny hole.
+- A good topic is a "wait, how does that work?" question about something people **see or touch every day but never think about**, with one satisfying mechanism and a twist. Best performers so far (Nov 2026): car key fob (1,175 views), plane windows (566), store security gates (440), traffic light sensors / open-world loading (355), steel ships float (281). Worst: abstract or niche topics (game AI pathfinding, golf dimples, pulse oximeter, crumple zones, speed cameras: 40-90 views). Prefer concrete, visible, universal objects; avoid topics that need a diagram of something the viewer has never seen.
+- The hook must be answerable as a yes/no curiosity gap in one glance ("Why are plane windows round?"), not a lecture topic.
 - Use WebSearch to check what is currently interesting, then research the mechanism. **Every factual claim must be checked against at least one solid source** (manufacturer/engineering/encyclopedic/reputable press). No made-up numbers: if a number can't be sourced, say it qualitatively. Put the sources in `meta.json`.
 
 ## 3. Script (`episodes/NN_slug/script.json`)
-- 8-9 lines, 105-135 words total, ~50-58 s when voiced. Line ids are short slugs; the **first** line is the hook, the **last** line has id `cta` and text `Follow Hidden Mechanics for more.`
-- Hook in the first 3 seconds: a surprising claim or question. One idea per line. Plain words. End on a twist/bonus.
-- Voice settings: `{"voice": "am_michael", "speed": 1.08}`.
+- **5-7 lines, 65-85 words total, 25-35 s when voiced.** Line ids are short slugs; the first line is the hook. **No `cta` line** (no "follow" outro: it is dead air people swipe away from).
+- Hook: the very first words are the question or the surprising claim (under ~2 s, no throat-clearing like "Ever wonder..."). One idea per line. Plain words. Cut every sentence that doesn't move toward the payoff.
+- End on the twist, and write the last line so it leads naturally back into the hook (e.g. ends on "...and that's exactly why" / repeats the hook's key noun), so the loop feels seamless and replays count.
+- Voice settings: `{"voice": "am_michael", "speed": 1.15}`.
 - `python3 -m hm.studio voice EP` -> writes voice.wav + timeline.json (word timings). Read the timeline to place animation beats on words.
 
 ## 4. Animation (`episodes/NN_slug/scenes.py`)
 - `from hm.core import *` and `from hm.props import *`. Define `draw(c, t)` (cairo context, seconds) and `SFX()`.
-- The engine draws the background, the outro (for the `cta` line) and the captions; scenes draw everything else. Multiply scene alpha by `1 - cta_amount(t)`.
+- The engine draws the background and the captions; scenes draw everything else. (`cta_amount(t)` is 0 when there is no `cta` line; keep multiplying by `1 - cta_amount(t)` so old episodes still render.)
+- **Frame 0 must already show the main visual and the hook title at full opacity**: no fade-in or pop-in at t=0 (the first frame is the thumbnail in the feed and decides the swipe). Animate *within* the scene from there.
+- Keep it busy: something new appears or moves at least every ~1.5 s. The last ~0.5 s should look close to the first frame so the loop is smooth.
 - Timing helpers: `S(id)`/`E(id)` line start/end, `wt(id, "word", nth=0, end=False)` the moment a word is spoken. Easing: `pr(t, start, dur)` progress 0..1, `ease`, `eout`, `eio`, `back` (pop-in). Drawing: `rr` rounded rect, `fill`, `text`, `pill`, `glow`, `check`, `cross`, `lock_icon`, `safe_scale` (use instead of c.scale). Colors: CYAN, AMBER, GREEN, RED, PURPLE, WHITE, MUTED, YEL.
 - Helpers: `hook_title(c, t, "LINE ONE", "LINE TWO", S(second_line_id))`, `scene_label(c, t, line_id, "LABEL", color)` for the top pill of each beat.
-- Layout (1080x1920): title/labels y 200-345, main stage y 420-1300, captions at y 1470 (keep 1380-1560 clear), outro owns the screen at the end.
+- Layout (1080x1920): title/labels y 200-345, main stage y 420-1300, captions at y 1470 (keep 1380-1560 clear).
 - Style: dark navy background, flat shapes with soft glows, one clear visual per line, things pop in exactly on the word that names them, labels as outlined pills, red = danger/problem, green = fix/success, amber = energy/data, cyan = signals/neutral. Every line must have something moving. Props in `hm/props.py` (top-view car, key fob, house, radio bubbles...) can be reused; add new reusable props to props.py when they're generic.
 - Gotcha: when drawing a dashed polyline as separate segments, set the dash offset per segment from the cumulative length, or the dashes disappear.
 - `SFX()` returns `[(seconds, cue)]`, cue names from `hm.mix.CUES`: pop, blip, ping, wake, ok, success, rumble, warn, low, tick, rise, resolve. Whooshes between lines and the outro chime are automatic.
 
 ## 5. Check, then render once
-- `python3 -m hm.studio stills EP t1 t2 ...` at ~12 moments (the busiest moment of every line + the outro). Look at `EP/frames/sheet*.jpg` with Read. Fix overlaps, text outside the frame, empty stretches, anything unreadable. Re-check only what changed.
-- `python3 -m hm.studio video EP` -> `EP/final.mp4` (~35 s) and `EP/upload.mp4` (same video under 10 MB, which is the Chrome file-attach limit; upload this one). Pull 4 frames from the MP4 with ffmpeg and look once. Check loudness (`volumedetect` max around -1 to -2 dB).
+- `python3 -m hm.studio stills EP 0 t1 t2 ...` at ~10 moments: **always include t=0** (must be a strong, complete frame) and the busiest moment of every line. Look at `EP/frames/sheet*.jpg` with Read. Fix overlaps, text outside the frame, empty stretches, anything unreadable. Re-check only what changed.
+- `python3 -m hm.studio video EP` -> `EP/final.mp4` (25-35 s; if it's over 36 s, cut words and re-voice) and `EP/upload.mp4` (same video under 10 MB, which is the Chrome file-attach limit; upload this one). Pull 4 frames from the MP4 with ffmpeg and look once. Check loudness (`volumedetect` max around -1 to -2 dB).
 - Name: `hidden_mechanics_NN_slug.mp4`.
 
 ## 6. Save and publish (cloud, via GitHub Actions)

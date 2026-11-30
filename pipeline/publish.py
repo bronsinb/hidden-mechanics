@@ -106,13 +106,37 @@ def stats(tok):
                          "published_at": it["snippet"].get("publishedAt"), "privacy": it["status"].get("privacyStatus"),
                          "views": int(s.get("viewCount", 0)), "likes": int(s.get("likeCount", 0)),
                          "comments": int(s.get("commentCount", 0))})
+    # Watch-time data (needs the yt-analytics.readonly scope on the refresh token; skipped quietly without it)
+    try:
+        start = min(r["published_at"][:10] for r in rows if r.get("published_at")) if rows else "2026-11-01"
+        q = urllib.parse.urlencode({"ids": "channel==MINE", "startDate": start,
+                                    "endDate": dt.date.today().isoformat(),
+                                    "metrics": "views,averageViewDuration,averageViewPercentage,likes,subscribersGained",
+                                    "dimensions": "video", "sort": "-views", "maxResults": "200"})
+        st, _, out = http("GET", f"https://youtubeanalytics.googleapis.com/v2/reports?{q}", headers={"Authorization": f"Bearer {tok}"})
+        if st == 200:
+            rep = json.loads(out)
+            cols = [h["name"] for h in rep.get("columnHeaders", [])]
+            by_id = {row[0]: dict(zip(cols, row)) for row in rep.get("rows", [])}
+            for r in rows:
+                a = by_id.get(r["id"])
+                if a:
+                    r["avg_view_s"] = a.get("averageViewDuration")
+                    r["avg_view_pct"] = a.get("averageViewPercentage")
+                    r["subs_gained"] = a.get("subscribersGained")
+            print("Analytics: watch-time data included.")
+        else:
+            print(f"Analytics not available ({st}); re-authorize with the yt-analytics.readonly scope to get watch time.")
+    except Exception as e:  # never fail the stats run over analytics
+        print(f"Analytics skipped: {e}")
     path = os.path.join(ROOT, "pipeline", "stats.json")
     hist = json.load(open(path)) if os.path.exists(path) else []
     hist.append({"fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                  "videos": sorted(rows, key=lambda r: r["n"])})
     json.dump(hist, open(path, "w"), indent=1, ensure_ascii=False)
     for r in sorted(rows, key=lambda r: r["n"]):
-        print(f"#{r['n']:>2} {r['privacy']:<8} {r['published_at']}  views {r['views']:>6}  likes {r['likes']:>4}  {r['title']}")
+        wt_ = f"  watched {r['avg_view_pct']:.0f}% ({r['avg_view_s']}s)" if r.get("avg_view_pct") is not None else ""
+        print(f"#{r['n']:>2} {r['privacy']:<8} {r['published_at']}  views {r['views']:>6}  likes {r['likes']:>4}{wt_}  {r['title']}")
 
 
 def main():
