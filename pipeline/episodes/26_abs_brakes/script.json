@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lines": [
+    {"id": "hook",    "text": "Slam the brakes on ice, and the pedal starts buzzing like something broke. It didn't. That's your anti lock brakes saving you."},
+    {"id": "lock",    "text": "When a wheel locks and skids, it actually grips the road less, and a sliding front wheel can't steer."},
+    {"id": "sensors", "text": "So every wheel has a speed sensor. A computer watches for a wheel slowing down suspiciously fast, the sign it's about to lock."},
+    {"id": "pulse",   "text": "Then valves release and reapply that wheel's brake pressure, up to fifteen times a second in some systems."},
+    {"id": "steer",   "text": "The tires keep rolling just enough to grip, so you can still steer around the danger."},
+    {"id": "tip",     "text": "So don't pump the brakes. Press hard, hold it, and steer."},
+    {"id": "cta",     "text": "Follow Hidden Mechanics for more."}
+  ]
+}

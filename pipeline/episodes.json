@@ -446,5 +446,20 @@
   "youtube_id": "rSk8SM9O-80",
   "video_url": "https://youtube.com/shorts/rSk8SM9O-80",
   "uploaded_at": "2026-11-29T03:51:18Z"
+ },
+ {
+  "n": 26,
+  "slug": "abs_brakes",
+  "title": "Why Your Brake Pedal Buzzes on Ice 🚗 #shorts",
+  "topic": "How anti-lock brakes (ABS) work: wheel speed sensors, pulsing pressure, steering while braking",
+  "category": "cars",
+  "date": "2026-11-29",
+  "video": "videos/hidden_mechanics_26_abs_brakes.mp4",
+  "publish_at": "2026-12-01T10:00:00-08:00",
+  "sources": [
+   "https://auto.howstuffworks.com/anti-lock-brake.htm",
+   "https://www.mazdausa.com/resource-center/what-is-abs"
+  ],
+  "status": "ready"
  }
 ]
