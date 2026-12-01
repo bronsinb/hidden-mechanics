@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",    "text": "Why does your phone ignore you when you wear gloves?"},
+    {"id": "grid",    "text": "Under the glass is an invisible grid of wires, and every crossing holds a tiny charge."},
+    {"id": "finger",  "text": "Your skin conducts, so a fingertip pulls some charge away from the crossings under it."},
+    {"id": "chip",    "text": "A chip scans every crossing, finds where the charge dropped, and that's your tap."},
+    {"id": "gloves",  "text": "Wool and leather don't conduct, so nothing changes."},
+    {"id": "sausage", "text": "In a 2010 cold snap, South Koreans tapped their iPhones with sausages. Meat conducts. Gloves don't."}
+  ]
+}
