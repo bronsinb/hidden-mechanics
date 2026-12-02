@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",   "text": "Your toilet has no pump. So what pulls everything down?"},
+    {"id": "tube",   "text": "Behind the bowl is a hidden S-shaped tube that climbs up before it drops to the sewer."},
+    {"id": "slow",   "text": "Pour water in slowly, and it just spills over the top. Nothing happens."},
+    {"id": "fast",   "text": "A flush dumps the whole tank in seconds and fills that tube completely."},
+    {"id": "siphon", "text": "Now it's a siphon. Falling water pulls the rest of the bowl along with it."},
+    {"id": "gurgle", "text": "That gurgle at the end? Air breaking the siphon. No pump at all."}
+  ]
+}

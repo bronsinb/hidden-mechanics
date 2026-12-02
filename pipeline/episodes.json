@@ -483,5 +483,21 @@
   "youtube_id": "pMIgibZuAI8",
   "video_url": "https://youtube.com/shorts/pMIgibZuAI8",
   "uploaded_at": "2026-12-01T03:56:40Z"
+ },
+ {
+  "n": 28,
+  "slug": "toilet_siphon",
+  "title": "Your Toilet Has No Pump. So How Does It Flush? 🚽 #shorts",
+  "topic": "How a toilet flushes without a pump (siphon)",
+  "category": "home",
+  "date": "2026-12-01",
+  "video": "videos/hidden_mechanics_28_toilet_siphon.mp4",
+  "publish_at": "2026-12-03T18:00:00-05:00",
+  "sources": [
+   "https://home.howstuffworks.com/toilet2.htm",
+   "https://assist.kohler.com/en/toilets-and-seats/How-a-Toilet-Flushes",
+   "https://www.thisoldhouse.com/plumbing/how-does-a-siphon-work"
+  ],
+  "status": "ready"
  }
 ]
