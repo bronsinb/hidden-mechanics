@@ -1,506 +1,522 @@
 [
- {
-  "n": 1,
-  "slug": "keyless_entry",
-  "title": "How Your Car Knows Exactly Where Your Key Is 🔑 #shorts",
-  "topic": "Passive keyless entry: LF antennas, signal strength location, relay attacks, UWB time-of-flight",
-  "category": "cars",
-  "date": "2026-11-06",
-  "video_url": "https://youtube.com/shorts/QyrfePYXnV4",
-  "publish_at": "2026-11-06T15:39:00-08:00",
-  "status": "published",
-  "youtube_id": "QyrfePYXnV4",
-  "video": "videos/hidden_mechanics_01_keyless_entry.mp4"
- },
- {
-  "n": 2,
-  "slug": "round_plane_windows",
-  "title": "Why Are Airplane Windows Round? ✈️ #shorts",
-  "topic": "Stress concentration at sharp corners, de Havilland Comet 1954 fatigue failures, three-pane windows and the breather hole",
-  "category": "planes",
-  "date": "2026-11-06",
-  "video_url": "https://youtube.com/shorts/Bq2Uje3z8vA",
-  "publish_at": "2026-11-07T10:00:00-08:00",
-  "sources": [
-   "https://migflug.com/jetflights/de-havilland-comet-metal-fatigue-square-windows-investigation-1954/",
-   "https://migflug.com/afterburner/why-aircraft-windows-have-a-tiny-bleed-hole/"
-  ],
-  "status": "scheduled",
-  "youtube_id": "Bq2Uje3z8vA",
-  "video": "videos/hidden_mechanics_02_round_plane_windows.mp4"
- },
- {
-  "n": 3,
-  "slug": "phone_knows_up",
-  "title": "How Your Phone Knows Which Way Is Up 📱 #shorts",
-  "topic": "Smartphone MEMS accelerometer: proof mass on springs, capacitive plates, 3 axes, screen rotation, free fall reads 0 g, Apple Sudden Motion Sensor",
-  "category": "phones",
-  "date": "2026-11-06",
-  "video": "videos/hidden_mechanics_03_phone_knows_up.mp4",
-  "publish_at": "2026-11-08T10:00:00-08:00",
-  "sources": [
-   "https://arxiv.org/abs/1507.02224",
-   "https://en.wikipedia.org/wiki/Sudden_Motion_Sensor",
-   "https://maketecheasier.com/how-phone-accelerometers-detect-orientation/"
-  ],
-  "status": "scheduled",
-  "youtube_id": "4v30kml35UE",
-  "video_url": "https://youtube.com/shorts/4v30kml35UE",
-  "uploaded_at": "2026-11-07T04:24:03Z"
- },
- {
-  "n": 4,
-  "slug": "microwave_heats",
-  "title": "How Does a Microwave Actually Heat Food? 🔥 #shorts",
-  "topic": "Microwave oven: magnetron, 2.45 GHz / 12 cm waves, polar water molecules twisting (dielectric heating), ~1 cm penetration (not inside-out), hot spots and the turntable, door mesh",
-  "category": "home appliances",
-  "date": "2026-11-07",
-  "video": "videos/hidden_mechanics_04_microwave_heats.mp4",
-  "publish_at": "2026-11-09T10:00:00-08:00",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Microwave_oven",
-   "https://www.scienceabc.com/innovation/how-does-a-microwave-oven-work.html"
-  ],
-  "status": "scheduled",
-  "youtube_id": "FnvGn3EtZb0",
-  "video_url": "https://youtube.com/shorts/FnvGn3EtZb0",
-  "uploaded_at": "2026-11-08T03:52:52Z"
- },
- {
-  "n": 5,
-  "slug": "traffic_light_knows",
-  "title": "How a Red Light Knows You're Waiting 🚦 #shorts",
-  "topic": "Inductive loop vehicle detectors at traffic signals: saw-cut wire loop, AC field, eddy currents lower inductance, detector tells controller; bikes and where to stop",
-  "category": "roads & cities",
-  "date": "2026-11-08",
-  "video": "videos/hidden_mechanics_05_traffic_light_knows.mp4",
-  "publish_at": "2026-11-10T10:00:00-08:00",
-  "sources": [
-   "https://www.trafficcontrolcorp.com/feeds/blog/inductive-loop-sensor",
-   "https://www.bikewalknc.org/bicycle-detection-at-traffic-signals/",
-   "https://en.wikipedia.org/wiki/Induction_loop"
-  ],
-  "status": "scheduled",
-  "youtube_id": "855qAGub-cU",
-  "video_url": "https://youtube.com/shorts/855qAGub-cU",
-  "uploaded_at": "2026-11-09T03:57:05Z"
- },
- {
-  "n": 6,
-  "slug": "noise_cancelling",
-  "title": "How Noise-Cancelling Headphones Erase Sound 🎧 #shorts",
-  "topic": "Active noise cancelling headphones: outside mic, inverted anti-noise, destructive interference, inside feedback mic, best on low steady sounds, voices/sudden sounds blocked passively, 1950s cockpit origins",
-  "category": "personal tech",
-  "date": "2026-11-09",
-  "video": "videos/hidden_mechanics_06_noise_cancelling.mp4",
-  "publish_at": "2026-11-11T10:00:00-08:00",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Active_noise_control",
-   "https://www.headphonesty.com/2020/10/how-noise-cancelling-headphone-work"
-  ],
-  "status": "scheduled",
-  "youtube_id": "rpLl1QLuHr0",
-  "video_url": "https://youtube.com/shorts/rpLl1QLuHr0",
-  "uploaded_at": "2026-11-10T03:52:11Z"
- },
- {
-  "n": 7,
-  "slug": "gps_finds_you",
-  "title": "How GPS Finds You (and Why It Needs Einstein) 🛰️ #shorts",
-  "topic": "GPS: ~31 satellites at 20,200 km with atomic clocks broadcast time + position, receiver measures travel time x speed of light, intersecting ranges, 4th satellite solves receiver clock error, relativity +38.6 us/day (11.4 km/day) corrected by tuning clocks to 10.22999999543 MHz",
-  "category": "navigation & space",
-  "date": "2026-11-10",
-  "video": "videos/hidden_mechanics_07_gps_finds_you.mp4",
-  "publish_at": "2026-11-12T10:00:00-08:00",
-  "sources": [
-   "https://www.gps.gov/systems/gps/space/",
-   "https://en.wikipedia.org/wiki/Global_Positioning_System",
-   "https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System"
-  ],
-  "status": "scheduled",
-  "youtube_id": "756cxUSwj7o",
-  "video_url": "https://youtube.com/shorts/756cxUSwj7o",
-  "uploaded_at": "2026-11-11T03:52:59Z"
- },
- {
-  "n": 8,
-  "slug": "skyscraper_damper",
-  "title": "The 660-Tonne Ball That Keeps a Skyscraper Steady 🏙️ #shorts",
-  "topic": "Tuned mass damper in Taipei 101: 660 t ball of 41 steel plates hung as a pendulum, tuned to the tower's sway, moves against it, dampers turn motion to heat, up to 40% less sway, 1 m swing in Typhoon Soudelor 2015",
-  "category": "buildings",
-  "date": "2026-11-11",
-  "video": "videos/hidden_mechanics_08_skyscraper_damper.mp4",
-  "publish_at": "2026-11-13T10:00:00-08:00",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Taipei_101",
-   "https://en.wikipedia.org/wiki/Tuned_mass_damper"
-  ],
-  "status": "scheduled",
-  "youtube_id": "fHSKvITzuCM",
-  "video_url": "https://youtube.com/shorts/fHSKvITzuCM",
-  "uploaded_at": "2026-11-12T03:52:15Z"
- },
- {
-  "n": 9,
-  "slug": "undersea_cables",
-  "title": "The Internet Runs Along the Ocean Floor 🌊 #shorts",
-  "topic": "Undersea internet cables",
-  "category": "internet",
-  "date": "2026-11-12",
-  "video": "videos/hidden_mechanics_09_undersea_cables.mp4",
-  "publish_at": "2026-11-14T10:00:00-08:00",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Submarine_communications_cable"
-  ],
-  "status": "scheduled",
-  "youtube_id": "lQrXpiEjpbo",
-  "video_url": "https://youtube.com/shorts/lQrXpiEjpbo",
-  "uploaded_at": "2026-11-13T03:54:12Z"
- },
- {
-  "n": 10,
-  "slug": "train_wheels",
-  "title": "How Trains Turn Without Steering 🚆 #shorts",
-  "topic": "How trains turn: conical wheels and hunting",
-  "category": "trains",
-  "date": "2026-11-13",
-  "video": "videos/hidden_mechanics_10_train_wheels.mp4",
-  "publish_at": "2026-11-15T10:00:00-08:00",
-  "sources": [
-   "https://practical.engineering/blog/2023/10/3/why-are-rails-shaped-like-that",
-   "https://en.wikipedia.org/wiki/Hunting_oscillation"
-  ],
-  "status": "scheduled",
-  "youtube_id": "UQSVe8lzDpU",
-  "video_url": "https://youtube.com/shorts/UQSVe8lzDpU",
-  "uploaded_at": "2026-11-14T03:52:48Z"
- },
- {
-  "n": 11,
-  "slug": "miami_drawbridges",
-  "title": "Why Do Miami's Roads Stand Up? 🎮 #GTA6 #shorts",
-  "topic": "Miami's drawbridges: how bascule bridges open (GTA 6 week #1)",
-  "category": "gaming x engineering",
-  "date": "2026-11-14",
-  "video": "videos/hidden_mechanics_11_miami_drawbridges.mp4",
-  "publish_at": "2026-11-16T10:00:00-08:00",
-  "sources": [
-   "https://codes.findlaw.com/cfr/title-33-navigation-and-navigable-waters/cfr-sect-33-117-305/",
-   "https://engineerfix.com/how-does-a-bascule-bridge-work/",
-   "https://www.madehow.com/Volume-6/Draw-Bridge.html",
-   "https://multco.us/info/strauss-type-bascule-bridge"
-  ],
-  "status": "scheduled",
-  "youtube_id": "-bGcN6Cz_Rk",
-  "video_url": "https://youtube.com/shorts/-bGcN6Cz_Rk",
-  "uploaded_at": "2026-11-15T03:58:11Z"
- },
- {
-  "n": 12,
-  "slug": "crumple_zones",
-  "title": "Why Are Real Cars Built to Crumple? 🎮 #GTA6 #shorts",
-  "topic": "Game crashes vs real life: crumple zones and the safety cell (GTA 6 week #2)",
-  "category": "gaming x engineering",
-  "date": "2026-11-15",
-  "video": "videos/hidden_mechanics_12_crumple_zones.mp4",
-  "publish_at": "2026-11-17T10:00:00-08:00",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Crumple_zone"
-  ],
-  "status": "scheduled",
-  "youtube_id": "xX7Pi-YWV3Q",
-  "video_url": "https://youtube.com/shorts/xX7Pi-YWV3Q",
-  "uploaded_at": "2026-11-16T03:51:56Z"
- },
- {
-  "n": 13,
-  "slug": "speed_cameras",
-  "title": "How Do Speed Cameras Catch You So Fast? 🎮 #GTA6 #shorts",
-  "topic": "Speed cameras vs games: radar Doppler, lidar timing, average speed (GTA 6 week #3)",
-  "category": "gaming x engineering",
-  "date": "2026-11-16",
-  "video": "videos/hidden_mechanics_13_speed_cameras.mp4",
-  "publish_at": "2026-11-18T10:00:00-08:00",
-  "sources": [
-   "https://santaclara.courts.ca.gov/system/files/general/how-does-laser-speed-gun-work.pdf",
-   "https://jalopnik.com/2135548/speed-camera-measure-speed-accurately/"
-  ],
-  "status": "scheduled",
-  "youtube_id": "jpbbPDpNLqQ",
-  "video_url": "https://youtube.com/shorts/jpbbPDpNLqQ",
-  "uploaded_at": "2026-11-17T03:52:34Z"
- },
- {
-  "n": 14,
-  "slug": "open_world_streaming",
-  "title": "How Do Open Worlds Have No Loading Screens? 🎮 #GTA6 #shorts",
-  "topic": "How open-world games load a whole city with no loading screens (GTA 6 week #4, launch day)",
-  "category": "gaming x engineering",
-  "date": "2026-11-17",
-  "video": "videos/hidden_mechanics_14_open_world_streaming.mp4",
-  "publish_at": "2026-11-19T10:00:00-08:00",
-  "sources": [
-   "https://developers.meta.com/horizon/blog/now-available-guide-to-asset-streaming-in-open-world-games-/",
-   "https://at-web1.www.anandtech.com/show/15848/storage-matters-xbox-ps5-new-era-of-gaming/3",
-   "https://www.fox10tv.com/2026/10/16/gta-6-locks-nov-19-release-date-after-delays/?outputType=amp"
-  ],
-  "status": "scheduled",
-  "youtube_id": "cYt9Xe0MI84",
-  "video_url": "https://youtube.com/shorts/cYt9Xe0MI84",
-  "uploaded_at": "2026-11-18T03:52:50Z"
- },
- {
-  "n": 15,
-  "slug": "game_crowd_ai",
-  "title": "How Do Game Characters Know Where to Go? 🎮 #GTA6 #shorts",
-  "topic": "How game traffic and pedestrians decide where to go: road graphs, navmesh, A*, flocking (GTA 6 week #5)",
-  "category": "gaming x engineering",
-  "date": "2026-11-18",
-  "video": "videos/hidden_mechanics_15_game_crowd_ai.mp4",
-  "publish_at": "2026-11-20T10:00:00-08:00",
-  "sources": [
-   "https://kindatechnical.com/game-development/pathfinding-a-star-dijkstra-and-navigation-meshes.html",
-   "https://research.ncl.ac.uk/game/mastersdegree/gametechnologies/previousinformation/artificialintelligence2path-findingandcrowds/2017 Tutorial 13 - Path-Finding and Crowd Management.pdf"
-  ],
-  "status": "scheduled",
-  "youtube_id": "l52kAbYKEU4",
-  "video_url": "https://youtube.com/shorts/l52kAbYKEU4",
-  "uploaded_at": "2026-11-19T03:53:03Z"
- },
- {
-  "n": 16,
-  "slug": "pulse_oximeter",
-  "title": "How a Finger Clip Reads Your Blood Oxygen ❤️ #shorts",
-  "topic": "How a pulse oximeter reads blood oxygen with red and infrared light",
-  "category": "medical tech",
-  "date": "2026-11-19",
-  "video": "videos/hidden_mechanics_16_pulse_oximeter.mp4",
-  "publish_at": "2026-11-21T10:00:00-08:00",
-  "sources": [
-   "https://opencriticalcare.org/faq-category/how-pulse-oximeters-work/",
-   "https://howequipmentworks.com/pulse_oximeter"
-  ],
-  "status": "scheduled",
-  "youtube_id": "f6pRRDv0dn8",
-  "video_url": "https://youtube.com/shorts/f6pRRDv0dn8",
-  "uploaded_at": "2026-11-20T03:51:41Z"
- },
- {
-  "n": 17,
-  "slug": "high_voltage_lines",
-  "title": "Why Power Lines Run at 100,000+ Volts ⚡ #shorts",
-  "topic": "Why transmission lines use very high voltage (I squared R losses, transformers, air insulation)",
-  "category": "energy",
-  "date": "2026-11-20",
-  "video": "videos/hidden_mechanics_17_high_voltage_lines.mp4",
-  "publish_at": "2026-11-22T10:00:00-08:00",
-  "sources": [
-   "https://www.practical.engineering/blog/2019/9/24/how-do-electric-transmission-lines-work",
-   "https://www.eia.gov/tools/faqs/faq.php?id=105&t=3"
-  ],
-  "status": "scheduled",
-  "youtube_id": "Jall8NuROVA",
-  "video_url": "https://youtube.com/shorts/Jall8NuROVA",
-  "uploaded_at": "2026-11-21T03:51:52Z"
- },
- {
-  "n": 18,
-  "slug": "golf_ball_dimples",
-  "title": "Why Golf Balls Have Dimples ⛳ #shorts",
-  "topic": "Why golf balls have dimples: turbulent boundary layer, smaller wake, less drag",
-  "category": "sports",
-  "date": "2026-11-21",
-  "video": "videos/hidden_mechanics_18_golf_ball_dimples.mp4",
-  "publish_at": "2026-11-23T10:00:00-08:00",
-  "sources": [
-   "https://www.psu.edu/news/research/story/probing-question-how-do-dimples-make-golf-balls-travel-farther",
-   "https://van.physics.illinois.edu/qa/listing.php?id=945"
-  ],
-  "status": "scheduled",
-  "youtube_id": "QRT2QhFKyGk",
-  "video_url": "https://youtube.com/shorts/QRT2QhFKyGk",
-  "uploaded_at": "2026-11-22T03:51:58Z"
- },
- {
-  "n": 19,
-  "slug": "turkey_popup_timer",
-  "title": "How Does a Turkey Pop-Up Timer Know? 🦃 #shorts",
-  "topic": "How a turkey pop-up timer works (fusible alloy + spring), Thanksgiving week",
-  "category": "kitchen",
-  "date": "2026-11-22",
-  "video": "videos/hidden_mechanics_19_turkey_popup_timer.mp4",
-  "publish_at": "2026-11-24T10:00:00-08:00",
-  "sources": [
-   "https://www.aip.org/inside-science/brief-how-pop-up-turkey-timers-work",
-   "https://home.howstuffworks.com/pop-up-timer.htm"
-  ],
-  "status": "scheduled",
-  "youtube_id": "wV9690C4Hjc",
-  "video_url": "https://youtube.com/shorts/wV9690C4Hjc",
-  "uploaded_at": "2026-11-23T03:52:04Z"
- },
- {
-  "n": 20,
-  "slug": "steel_ships_float",
-  "title": "How Do Steel Ships Float? 🚢 #shorts",
-  "topic": "How steel ships float: Archimedes, hollow hulls, average density, load lines",
-  "category": "ships",
-  "date": "2026-11-23",
-  "video": "videos/hidden_mechanics_20_steel_ships_float.mp4",
-  "publish_at": "2026-11-25T10:00:00-08:00",
-  "sources": [
-   "https://gard.no/en/insights/why-do-ships-float",
-   "https://manoa.hawaii.edu/exploringourfluidearth/physical/navigation-and-transportation/transportation-and-ship-design"
-  ],
-  "status": "scheduled",
-  "youtube_id": "cFl6d7QcRfQ",
-  "video_url": "https://youtube.com/shorts/cFl6d7QcRfQ",
-  "uploaded_at": "2026-11-24T03:52:08Z"
- },
- {
-  "n": 21,
-  "slug": "first_down_line",
-  "title": "How the Yellow First-Down Line Works 🏈 #shorts",
-  "topic": "How the TV yellow first-down line works (camera sensors, field model, color keying), Thanksgiving Day",
-  "category": "broadcast tech",
-  "date": "2026-11-24",
-  "video": "videos/hidden_mechanics_21_first_down_line.mp4",
-  "publish_at": "2026-11-26T10:00:00-08:00",
-  "sources": [
-   "https://entertainment.howstuffworks.com/first-down-line.htm",
-   "https://ethw.org/The_Making_of_Football%27s_Yellow_First-and-Ten_Line"
-  ],
-  "status": "scheduled",
-  "youtube_id": "V7OvFaCH4DA",
-  "video_url": "https://youtube.com/shorts/V7OvFaCH4DA",
-  "uploaded_at": "2026-11-25T03:52:30Z"
- },
- {
-  "n": 22,
-  "slug": "store_security_tags",
-  "title": "How Store Security Gates Catch You 🛍️ #shorts",
-  "topic": "How store anti-theft tags and gates work (acousto-magnetic 58 kHz, RF 8.2 MHz), Black Friday",
-  "category": "retail tech",
-  "date": "2026-11-25",
-  "video": "videos/hidden_mechanics_22_store_security_tags.mp4",
-  "publish_at": "2026-11-27T10:00:00-08:00",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Electronic_article_surveillance",
-   "https://www.vice.com/en/article/the-hidden-acoustics-and-physics-behind-anti-shoplifting-tags"
-  ],
-  "status": "scheduled",
-  "youtube_id": "BJ5HjaC8tuo",
-  "video_url": "https://youtube.com/shorts/BJ5HjaC8tuo",
-  "uploaded_at": "2026-11-26T03:51:58Z"
- },
- {
-  "n": 23,
-  "slug": "iss_orbit",
-  "title": "Why Doesn't the Space Station Fall? 🛰️ #shorts",
-  "topic": "Why the ISS doesn't fall: orbit as continuous free fall, 17,500 mph, drag and reboosts",
-  "category": "space",
-  "date": "2026-11-26",
-  "video": "videos/hidden_mechanics_23_iss_orbit.mp4",
-  "publish_at": "2026-11-28T10:00:00-08:00",
-  "sources": [
-   "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/",
-   "https://www.space.com/space-exploration/international-space-station/space-mysteries-how-does-the-iss-stay-in-orbit-without-falling-to-earth"
-  ],
-  "status": "scheduled",
-  "youtube_id": "uP0bR4_Gxw8",
-  "video_url": "https://youtube.com/shorts/uP0bR4_Gxw8",
-  "uploaded_at": "2026-11-27T03:51:53Z"
- },
- {
-  "n": 24,
-  "slug": "snowmaking",
-  "title": "How Ski Resorts Make Snow ❄️ #shorts",
-  "topic": "How ski resorts make snow: snow guns, evaporative cooling, nucleating agents, wet-bulb temperature",
-  "category": "outdoors",
-  "date": "2026-11-27",
-  "video": "videos/hidden_mechanics_24_snowmaking.mp4",
-  "publish_at": "2026-11-29T10:00:00-08:00",
-  "sources": [
-   "https://www.foxweather.com/learn/fake-snow-make-your-own-snow-when-mother-nature-wont-cooperate",
-   "https://www.gearpatrol.com/tech/a202055/how-snow-making-works/"
-  ],
-  "status": "scheduled",
-  "youtube_id": "pLnH5FKmXWw",
-  "video_url": "https://youtube.com/shorts/pLnH5FKmXWw",
-  "uploaded_at": "2026-11-28T03:51:30Z"
- },
- {
-  "n": 25,
-  "slug": "card_payment_flow",
-  "title": "What Happens When You Click Buy? 💳 #shorts",
-  "topic": "What happens when you click Buy: card authorization round trip, holds and settlement (Cyber Monday)",
-  "category": "money tech",
-  "date": "2026-11-28",
-  "video": "videos/hidden_mechanics_25_card_payment_flow.mp4",
-  "publish_at": "2026-11-30T10:00:00-08:00",
-  "sources": [
-   "https://worldpay.com/en/insights/articles/how-a-payment-transaction-is-processed",
-   "https://www.americanexpress.com/en-us/credit-cards/credit-intel/credit-card-processing/"
-  ],
-  "status": "scheduled",
-  "youtube_id": "rSk8SM9O-80",
-  "video_url": "https://youtube.com/shorts/rSk8SM9O-80",
-  "uploaded_at": "2026-11-29T03:51:18Z"
- },
- {
-  "n": 26,
-  "slug": "abs_brakes",
-  "title": "Why Your Brake Pedal Buzzes on Ice 🚗 #shorts",
-  "topic": "How anti-lock brakes (ABS) work: wheel speed sensors, pulsing pressure, steering while braking",
-  "category": "cars",
-  "date": "2026-11-29",
-  "video": "videos/hidden_mechanics_26_abs_brakes.mp4",
-  "publish_at": "2026-12-01T10:00:00-08:00",
-  "sources": [
-   "https://auto.howstuffworks.com/anti-lock-brake.htm",
-   "https://www.mazdausa.com/resource-center/what-is-abs"
-  ],
-  "status": "scheduled",
-  "youtube_id": "mkk1ySonEOs",
-  "video_url": "https://youtube.com/shorts/mkk1ySonEOs",
-  "uploaded_at": "2026-11-30T03:52:33Z"
- },
- {
-  "n": 27,
-  "slug": "touchscreen_gloves",
-  "title": "Why Your Phone Ignores Gloves 🧤 #shorts",
-  "topic": "Why phones ignore gloves (capacitive touchscreens)",
-  "category": "phones",
-  "date": "2026-11-30",
-  "video": "videos/hidden_mechanics_27_touchscreen_gloves.mp4",
-  "publish_at": "2026-12-02T18:00:00-05:00",
-  "sources": [
-   "https://www.sciencealert.com/how-does-a-touchscreen-actually-work",
-   "https://www.theregister.com/on-prem/2010/02/12/frosty-fanbois-navigate-iphone-with-sausage/1139139",
-   "https://www.gearpatrol.com/outdoors/a38804510/smartphone-compatible-gloves-explained/"
-  ],
-  "status": "scheduled",
-  "youtube_id": "pMIgibZuAI8",
-  "video_url": "https://youtube.com/shorts/pMIgibZuAI8",
-  "uploaded_at": "2026-12-01T03:56:40Z"
- },
- {
-  "n": 28,
-  "slug": "toilet_siphon",
-  "title": "Your Toilet Has No Pump. So How Does It Flush? 🚽 #shorts",
-  "topic": "How a toilet flushes without a pump (siphon)",
-  "category": "home",
-  "date": "2026-12-01",
-  "video": "videos/hidden_mechanics_28_toilet_siphon.mp4",
-  "publish_at": "2026-12-03T18:00:00-05:00",
-  "sources": [
-   "https://home.howstuffworks.com/toilet2.htm",
-   "https://assist.kohler.com/en/toilets-and-seats/How-a-Toilet-Flushes",
-   "https://www.thisoldhouse.com/plumbing/how-does-a-siphon-work"
-  ],
-  "status": "scheduled",
-  "youtube_id": "UYbHMeySUDg",
-  "video_url": "https://youtube.com/shorts/UYbHMeySUDg",
-  "uploaded_at": "2026-12-02T03:52:07Z"
- }
+  {
+    "n": 1,
+    "slug": "keyless_entry",
+    "title": "How Your Car Knows Exactly Where Your Key Is 🔑 #shorts",
+    "topic": "Passive keyless entry: LF antennas, signal strength location, relay attacks, UWB time-of-flight",
+    "category": "cars",
+    "date": "2026-11-06",
+    "video_url": "https://youtube.com/shorts/QyrfePYXnV4",
+    "publish_at": "2026-11-06T15:39:00-08:00",
+    "status": "published",
+    "youtube_id": "QyrfePYXnV4",
+    "video": "videos/hidden_mechanics_01_keyless_entry.mp4"
+  },
+  {
+    "n": 2,
+    "slug": "round_plane_windows",
+    "title": "Why Are Airplane Windows Round? ✈️ #shorts",
+    "topic": "Stress concentration at sharp corners, de Havilland Comet 1954 fatigue failures, three-pane windows and the breather hole",
+    "category": "planes",
+    "date": "2026-11-06",
+    "video_url": "https://youtube.com/shorts/Bq2Uje3z8vA",
+    "publish_at": "2026-11-07T10:00:00-08:00",
+    "sources": [
+      "https://migflug.com/jetflights/de-havilland-comet-metal-fatigue-square-windows-investigation-1954/",
+      "https://migflug.com/afterburner/why-aircraft-windows-have-a-tiny-bleed-hole/"
+    ],
+    "status": "scheduled",
+    "youtube_id": "Bq2Uje3z8vA",
+    "video": "videos/hidden_mechanics_02_round_plane_windows.mp4"
+  },
+  {
+    "n": 3,
+    "slug": "phone_knows_up",
+    "title": "How Your Phone Knows Which Way Is Up 📱 #shorts",
+    "topic": "Smartphone MEMS accelerometer: proof mass on springs, capacitive plates, 3 axes, screen rotation, free fall reads 0 g, Apple Sudden Motion Sensor",
+    "category": "phones",
+    "date": "2026-11-06",
+    "video": "videos/hidden_mechanics_03_phone_knows_up.mp4",
+    "publish_at": "2026-11-08T10:00:00-08:00",
+    "sources": [
+      "https://arxiv.org/abs/1507.02224",
+      "https://en.wikipedia.org/wiki/Sudden_Motion_Sensor",
+      "https://maketecheasier.com/how-phone-accelerometers-detect-orientation/"
+    ],
+    "status": "scheduled",
+    "youtube_id": "4v30kml35UE",
+    "video_url": "https://youtube.com/shorts/4v30kml35UE",
+    "uploaded_at": "2026-11-07T04:24:03Z"
+  },
+  {
+    "n": 4,
+    "slug": "microwave_heats",
+    "title": "How Does a Microwave Actually Heat Food? 🔥 #shorts",
+    "topic": "Microwave oven: magnetron, 2.45 GHz / 12 cm waves, polar water molecules twisting (dielectric heating), ~1 cm penetration (not inside-out), hot spots and the turntable, door mesh",
+    "category": "home appliances",
+    "date": "2026-11-07",
+    "video": "videos/hidden_mechanics_04_microwave_heats.mp4",
+    "publish_at": "2026-11-09T10:00:00-08:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Microwave_oven",
+      "https://www.scienceabc.com/innovation/how-does-a-microwave-oven-work.html"
+    ],
+    "status": "scheduled",
+    "youtube_id": "FnvGn3EtZb0",
+    "video_url": "https://youtube.com/shorts/FnvGn3EtZb0",
+    "uploaded_at": "2026-11-08T03:52:52Z"
+  },
+  {
+    "n": 5,
+    "slug": "traffic_light_knows",
+    "title": "How a Red Light Knows You're Waiting 🚦 #shorts",
+    "topic": "Inductive loop vehicle detectors at traffic signals: saw-cut wire loop, AC field, eddy currents lower inductance, detector tells controller; bikes and where to stop",
+    "category": "roads & cities",
+    "date": "2026-11-08",
+    "video": "videos/hidden_mechanics_05_traffic_light_knows.mp4",
+    "publish_at": "2026-11-10T10:00:00-08:00",
+    "sources": [
+      "https://www.trafficcontrolcorp.com/feeds/blog/inductive-loop-sensor",
+      "https://www.bikewalknc.org/bicycle-detection-at-traffic-signals/",
+      "https://en.wikipedia.org/wiki/Induction_loop"
+    ],
+    "status": "scheduled",
+    "youtube_id": "855qAGub-cU",
+    "video_url": "https://youtube.com/shorts/855qAGub-cU",
+    "uploaded_at": "2026-11-09T03:57:05Z"
+  },
+  {
+    "n": 6,
+    "slug": "noise_cancelling",
+    "title": "How Noise-Cancelling Headphones Erase Sound 🎧 #shorts",
+    "topic": "Active noise cancelling headphones: outside mic, inverted anti-noise, destructive interference, inside feedback mic, best on low steady sounds, voices/sudden sounds blocked passively, 1950s cockpit origins",
+    "category": "personal tech",
+    "date": "2026-11-09",
+    "video": "videos/hidden_mechanics_06_noise_cancelling.mp4",
+    "publish_at": "2026-11-11T10:00:00-08:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Active_noise_control",
+      "https://www.headphonesty.com/2020/10/how-noise-cancelling-headphone-work"
+    ],
+    "status": "scheduled",
+    "youtube_id": "rpLl1QLuHr0",
+    "video_url": "https://youtube.com/shorts/rpLl1QLuHr0",
+    "uploaded_at": "2026-11-10T03:52:11Z"
+  },
+  {
+    "n": 7,
+    "slug": "gps_finds_you",
+    "title": "How GPS Finds You (and Why It Needs Einstein) 🛰️ #shorts",
+    "topic": "GPS: ~31 satellites at 20,200 km with atomic clocks broadcast time + position, receiver measures travel time x speed of light, intersecting ranges, 4th satellite solves receiver clock error, relativity +38.6 us/day (11.4 km/day) corrected by tuning clocks to 10.22999999543 MHz",
+    "category": "navigation & space",
+    "date": "2026-11-10",
+    "video": "videos/hidden_mechanics_07_gps_finds_you.mp4",
+    "publish_at": "2026-11-12T10:00:00-08:00",
+    "sources": [
+      "https://www.gps.gov/systems/gps/space/",
+      "https://en.wikipedia.org/wiki/Global_Positioning_System",
+      "https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System"
+    ],
+    "status": "scheduled",
+    "youtube_id": "756cxUSwj7o",
+    "video_url": "https://youtube.com/shorts/756cxUSwj7o",
+    "uploaded_at": "2026-11-11T03:52:59Z"
+  },
+  {
+    "n": 8,
+    "slug": "skyscraper_damper",
+    "title": "The 660-Tonne Ball That Keeps a Skyscraper Steady 🏙️ #shorts",
+    "topic": "Tuned mass damper in Taipei 101: 660 t ball of 41 steel plates hung as a pendulum, tuned to the tower's sway, moves against it, dampers turn motion to heat, up to 40% less sway, 1 m swing in Typhoon Soudelor 2015",
+    "category": "buildings",
+    "date": "2026-11-11",
+    "video": "videos/hidden_mechanics_08_skyscraper_damper.mp4",
+    "publish_at": "2026-11-13T10:00:00-08:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Taipei_101",
+      "https://en.wikipedia.org/wiki/Tuned_mass_damper"
+    ],
+    "status": "scheduled",
+    "youtube_id": "fHSKvITzuCM",
+    "video_url": "https://youtube.com/shorts/fHSKvITzuCM",
+    "uploaded_at": "2026-11-12T03:52:15Z"
+  },
+  {
+    "n": 9,
+    "slug": "undersea_cables",
+    "title": "The Internet Runs Along the Ocean Floor 🌊 #shorts",
+    "topic": "Undersea internet cables",
+    "category": "internet",
+    "date": "2026-11-12",
+    "video": "videos/hidden_mechanics_09_undersea_cables.mp4",
+    "publish_at": "2026-11-14T10:00:00-08:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Submarine_communications_cable"
+    ],
+    "status": "scheduled",
+    "youtube_id": "lQrXpiEjpbo",
+    "video_url": "https://youtube.com/shorts/lQrXpiEjpbo",
+    "uploaded_at": "2026-11-13T03:54:12Z"
+  },
+  {
+    "n": 10,
+    "slug": "train_wheels",
+    "title": "How Trains Turn Without Steering 🚆 #shorts",
+    "topic": "How trains turn: conical wheels and hunting",
+    "category": "trains",
+    "date": "2026-11-13",
+    "video": "videos/hidden_mechanics_10_train_wheels.mp4",
+    "publish_at": "2026-11-15T10:00:00-08:00",
+    "sources": [
+      "https://practical.engineering/blog/2023/10/3/why-are-rails-shaped-like-that",
+      "https://en.wikipedia.org/wiki/Hunting_oscillation"
+    ],
+    "status": "scheduled",
+    "youtube_id": "UQSVe8lzDpU",
+    "video_url": "https://youtube.com/shorts/UQSVe8lzDpU",
+    "uploaded_at": "2026-11-14T03:52:48Z"
+  },
+  {
+    "n": 11,
+    "slug": "miami_drawbridges",
+    "title": "Why Do Miami's Roads Stand Up? 🎮 #GTA6 #shorts",
+    "topic": "Miami's drawbridges: how bascule bridges open (GTA 6 week #1)",
+    "category": "gaming x engineering",
+    "date": "2026-11-14",
+    "video": "videos/hidden_mechanics_11_miami_drawbridges.mp4",
+    "publish_at": "2026-11-16T10:00:00-08:00",
+    "sources": [
+      "https://codes.findlaw.com/cfr/title-33-navigation-and-navigable-waters/cfr-sect-33-117-305/",
+      "https://engineerfix.com/how-does-a-bascule-bridge-work/",
+      "https://www.madehow.com/Volume-6/Draw-Bridge.html",
+      "https://multco.us/info/strauss-type-bascule-bridge"
+    ],
+    "status": "scheduled",
+    "youtube_id": "-bGcN6Cz_Rk",
+    "video_url": "https://youtube.com/shorts/-bGcN6Cz_Rk",
+    "uploaded_at": "2026-11-15T03:58:11Z"
+  },
+  {
+    "n": 12,
+    "slug": "crumple_zones",
+    "title": "Why Are Real Cars Built to Crumple? 🎮 #GTA6 #shorts",
+    "topic": "Game crashes vs real life: crumple zones and the safety cell (GTA 6 week #2)",
+    "category": "gaming x engineering",
+    "date": "2026-11-15",
+    "video": "videos/hidden_mechanics_12_crumple_zones.mp4",
+    "publish_at": "2026-11-17T10:00:00-08:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crumple_zone"
+    ],
+    "status": "scheduled",
+    "youtube_id": "xX7Pi-YWV3Q",
+    "video_url": "https://youtube.com/shorts/xX7Pi-YWV3Q",
+    "uploaded_at": "2026-11-16T03:51:56Z"
+  },
+  {
+    "n": 13,
+    "slug": "speed_cameras",
+    "title": "How Do Speed Cameras Catch You So Fast? 🎮 #GTA6 #shorts",
+    "topic": "Speed cameras vs games: radar Doppler, lidar timing, average speed (GTA 6 week #3)",
+    "category": "gaming x engineering",
+    "date": "2026-11-16",
+    "video": "videos/hidden_mechanics_13_speed_cameras.mp4",
+    "publish_at": "2026-11-18T10:00:00-08:00",
+    "sources": [
+      "https://santaclara.courts.ca.gov/system/files/general/how-does-laser-speed-gun-work.pdf",
+      "https://jalopnik.com/2135548/speed-camera-measure-speed-accurately/"
+    ],
+    "status": "scheduled",
+    "youtube_id": "jpbbPDpNLqQ",
+    "video_url": "https://youtube.com/shorts/jpbbPDpNLqQ",
+    "uploaded_at": "2026-11-17T03:52:34Z"
+  },
+  {
+    "n": 14,
+    "slug": "open_world_streaming",
+    "title": "How Do Open Worlds Have No Loading Screens? 🎮 #GTA6 #shorts",
+    "topic": "How open-world games load a whole city with no loading screens (GTA 6 week #4, launch day)",
+    "category": "gaming x engineering",
+    "date": "2026-11-17",
+    "video": "videos/hidden_mechanics_14_open_world_streaming.mp4",
+    "publish_at": "2026-11-19T10:00:00-08:00",
+    "sources": [
+      "https://developers.meta.com/horizon/blog/now-available-guide-to-asset-streaming-in-open-world-games-/",
+      "https://at-web1.www.anandtech.com/show/15848/storage-matters-xbox-ps5-new-era-of-gaming/3",
+      "https://www.fox10tv.com/2026/10/16/gta-6-locks-nov-19-release-date-after-delays/?outputType=amp"
+    ],
+    "status": "scheduled",
+    "youtube_id": "cYt9Xe0MI84",
+    "video_url": "https://youtube.com/shorts/cYt9Xe0MI84",
+    "uploaded_at": "2026-11-18T03:52:50Z"
+  },
+  {
+    "n": 15,
+    "slug": "game_crowd_ai",
+    "title": "How Do Game Characters Know Where to Go? 🎮 #GTA6 #shorts",
+    "topic": "How game traffic and pedestrians decide where to go: road graphs, navmesh, A*, flocking (GTA 6 week #5)",
+    "category": "gaming x engineering",
+    "date": "2026-11-18",
+    "video": "videos/hidden_mechanics_15_game_crowd_ai.mp4",
+    "publish_at": "2026-11-20T10:00:00-08:00",
+    "sources": [
+      "https://kindatechnical.com/game-development/pathfinding-a-star-dijkstra-and-navigation-meshes.html",
+      "https://research.ncl.ac.uk/game/mastersdegree/gametechnologies/previousinformation/artificialintelligence2path-findingandcrowds/2017 Tutorial 13 - Path-Finding and Crowd Management.pdf"
+    ],
+    "status": "scheduled",
+    "youtube_id": "l52kAbYKEU4",
+    "video_url": "https://youtube.com/shorts/l52kAbYKEU4",
+    "uploaded_at": "2026-11-19T03:53:03Z"
+  },
+  {
+    "n": 16,
+    "slug": "pulse_oximeter",
+    "title": "How a Finger Clip Reads Your Blood Oxygen ❤️ #shorts",
+    "topic": "How a pulse oximeter reads blood oxygen with red and infrared light",
+    "category": "medical tech",
+    "date": "2026-11-19",
+    "video": "videos/hidden_mechanics_16_pulse_oximeter.mp4",
+    "publish_at": "2026-11-21T10:00:00-08:00",
+    "sources": [
+      "https://opencriticalcare.org/faq-category/how-pulse-oximeters-work/",
+      "https://howequipmentworks.com/pulse_oximeter"
+    ],
+    "status": "scheduled",
+    "youtube_id": "f6pRRDv0dn8",
+    "video_url": "https://youtube.com/shorts/f6pRRDv0dn8",
+    "uploaded_at": "2026-11-20T03:51:41Z"
+  },
+  {
+    "n": 17,
+    "slug": "high_voltage_lines",
+    "title": "Why Power Lines Run at 100,000+ Volts ⚡ #shorts",
+    "topic": "Why transmission lines use very high voltage (I squared R losses, transformers, air insulation)",
+    "category": "energy",
+    "date": "2026-11-20",
+    "video": "videos/hidden_mechanics_17_high_voltage_lines.mp4",
+    "publish_at": "2026-11-22T10:00:00-08:00",
+    "sources": [
+      "https://www.practical.engineering/blog/2019/9/24/how-do-electric-transmission-lines-work",
+      "https://www.eia.gov/tools/faqs/faq.php?id=105&t=3"
+    ],
+    "status": "scheduled",
+    "youtube_id": "Jall8NuROVA",
+    "video_url": "https://youtube.com/shorts/Jall8NuROVA",
+    "uploaded_at": "2026-11-21T03:51:52Z"
+  },
+  {
+    "n": 18,
+    "slug": "golf_ball_dimples",
+    "title": "Why Golf Balls Have Dimples ⛳ #shorts",
+    "topic": "Why golf balls have dimples: turbulent boundary layer, smaller wake, less drag",
+    "category": "sports",
+    "date": "2026-11-21",
+    "video": "videos/hidden_mechanics_18_golf_ball_dimples.mp4",
+    "publish_at": "2026-11-23T10:00:00-08:00",
+    "sources": [
+      "https://www.psu.edu/news/research/story/probing-question-how-do-dimples-make-golf-balls-travel-farther",
+      "https://van.physics.illinois.edu/qa/listing.php?id=945"
+    ],
+    "status": "scheduled",
+    "youtube_id": "QRT2QhFKyGk",
+    "video_url": "https://youtube.com/shorts/QRT2QhFKyGk",
+    "uploaded_at": "2026-11-22T03:51:58Z"
+  },
+  {
+    "n": 19,
+    "slug": "turkey_popup_timer",
+    "title": "How Does a Turkey Pop-Up Timer Know? 🦃 #shorts",
+    "topic": "How a turkey pop-up timer works (fusible alloy + spring), Thanksgiving week",
+    "category": "kitchen",
+    "date": "2026-11-22",
+    "video": "videos/hidden_mechanics_19_turkey_popup_timer.mp4",
+    "publish_at": "2026-11-24T10:00:00-08:00",
+    "sources": [
+      "https://www.aip.org/inside-science/brief-how-pop-up-turkey-timers-work",
+      "https://home.howstuffworks.com/pop-up-timer.htm"
+    ],
+    "status": "scheduled",
+    "youtube_id": "wV9690C4Hjc",
+    "video_url": "https://youtube.com/shorts/wV9690C4Hjc",
+    "uploaded_at": "2026-11-23T03:52:04Z"
+  },
+  {
+    "n": 20,
+    "slug": "steel_ships_float",
+    "title": "How Do Steel Ships Float? 🚢 #shorts",
+    "topic": "How steel ships float: Archimedes, hollow hulls, average density, load lines",
+    "category": "ships",
+    "date": "2026-11-23",
+    "video": "videos/hidden_mechanics_20_steel_ships_float.mp4",
+    "publish_at": "2026-11-25T10:00:00-08:00",
+    "sources": [
+      "https://gard.no/en/insights/why-do-ships-float",
+      "https://manoa.hawaii.edu/exploringourfluidearth/physical/navigation-and-transportation/transportation-and-ship-design"
+    ],
+    "status": "scheduled",
+    "youtube_id": "cFl6d7QcRfQ",
+    "video_url": "https://youtube.com/shorts/cFl6d7QcRfQ",
+    "uploaded_at": "2026-11-24T03:52:08Z"
+  },
+  {
+    "n": 21,
+    "slug": "first_down_line",
+    "title": "How the Yellow First-Down Line Works 🏈 #shorts",
+    "topic": "How the TV yellow first-down line works (camera sensors, field model, color keying), Thanksgiving Day",
+    "category": "broadcast tech",
+    "date": "2026-11-24",
+    "video": "videos/hidden_mechanics_21_first_down_line.mp4",
+    "publish_at": "2026-11-26T10:00:00-08:00",
+    "sources": [
+      "https://entertainment.howstuffworks.com/first-down-line.htm",
+      "https://ethw.org/The_Making_of_Football%27s_Yellow_First-and-Ten_Line"
+    ],
+    "status": "scheduled",
+    "youtube_id": "V7OvFaCH4DA",
+    "video_url": "https://youtube.com/shorts/V7OvFaCH4DA",
+    "uploaded_at": "2026-11-25T03:52:30Z"
+  },
+  {
+    "n": 22,
+    "slug": "store_security_tags",
+    "title": "How Store Security Gates Catch You 🛍️ #shorts",
+    "topic": "How store anti-theft tags and gates work (acousto-magnetic 58 kHz, RF 8.2 MHz), Black Friday",
+    "category": "retail tech",
+    "date": "2026-11-25",
+    "video": "videos/hidden_mechanics_22_store_security_tags.mp4",
+    "publish_at": "2026-11-27T10:00:00-08:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Electronic_article_surveillance",
+      "https://www.vice.com/en/article/the-hidden-acoustics-and-physics-behind-anti-shoplifting-tags"
+    ],
+    "status": "scheduled",
+    "youtube_id": "BJ5HjaC8tuo",
+    "video_url": "https://youtube.com/shorts/BJ5HjaC8tuo",
+    "uploaded_at": "2026-11-26T03:51:58Z"
+  },
+  {
+    "n": 23,
+    "slug": "iss_orbit",
+    "title": "Why Doesn't the Space Station Fall? 🛰️ #shorts",
+    "topic": "Why the ISS doesn't fall: orbit as continuous free fall, 17,500 mph, drag and reboosts",
+    "category": "space",
+    "date": "2026-11-26",
+    "video": "videos/hidden_mechanics_23_iss_orbit.mp4",
+    "publish_at": "2026-11-28T10:00:00-08:00",
+    "sources": [
+      "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2/",
+      "https://www.space.com/space-exploration/international-space-station/space-mysteries-how-does-the-iss-stay-in-orbit-without-falling-to-earth"
+    ],
+    "status": "scheduled",
+    "youtube_id": "uP0bR4_Gxw8",
+    "video_url": "https://youtube.com/shorts/uP0bR4_Gxw8",
+    "uploaded_at": "2026-11-27T03:51:53Z"
+  },
+  {
+    "n": 24,
+    "slug": "snowmaking",
+    "title": "How Ski Resorts Make Snow ❄️ #shorts",
+    "topic": "How ski resorts make snow: snow guns, evaporative cooling, nucleating agents, wet-bulb temperature",
+    "category": "outdoors",
+    "date": "2026-11-27",
+    "video": "videos/hidden_mechanics_24_snowmaking.mp4",
+    "publish_at": "2026-11-29T10:00:00-08:00",
+    "sources": [
+      "https://www.foxweather.com/learn/fake-snow-make-your-own-snow-when-mother-nature-wont-cooperate",
+      "https://www.gearpatrol.com/tech/a202055/how-snow-making-works/"
+    ],
+    "status": "scheduled",
+    "youtube_id": "pLnH5FKmXWw",
+    "video_url": "https://youtube.com/shorts/pLnH5FKmXWw",
+    "uploaded_at": "2026-11-28T03:51:30Z"
+  },
+  {
+    "n": 25,
+    "slug": "card_payment_flow",
+    "title": "What Happens When You Click Buy? 💳 #shorts",
+    "topic": "What happens when you click Buy: card authorization round trip, holds and settlement (Cyber Monday)",
+    "category": "money tech",
+    "date": "2026-11-28",
+    "video": "videos/hidden_mechanics_25_card_payment_flow.mp4",
+    "publish_at": "2026-11-30T10:00:00-08:00",
+    "sources": [
+      "https://worldpay.com/en/insights/articles/how-a-payment-transaction-is-processed",
+      "https://www.americanexpress.com/en-us/credit-cards/credit-intel/credit-card-processing/"
+    ],
+    "status": "scheduled",
+    "youtube_id": "rSk8SM9O-80",
+    "video_url": "https://youtube.com/shorts/rSk8SM9O-80",
+    "uploaded_at": "2026-11-29T03:51:18Z"
+  },
+  {
+    "n": 26,
+    "slug": "abs_brakes",
+    "title": "Why Your Brake Pedal Buzzes on Ice 🚗 #shorts",
+    "topic": "How anti-lock brakes (ABS) work: wheel speed sensors, pulsing pressure, steering while braking",
+    "category": "cars",
+    "date": "2026-11-29",
+    "video": "videos/hidden_mechanics_26_abs_brakes.mp4",
+    "publish_at": "2026-12-01T10:00:00-08:00",
+    "sources": [
+      "https://auto.howstuffworks.com/anti-lock-brake.htm",
+      "https://www.mazdausa.com/resource-center/what-is-abs"
+    ],
+    "status": "scheduled",
+    "youtube_id": "mkk1ySonEOs",
+    "video_url": "https://youtube.com/shorts/mkk1ySonEOs",
+    "uploaded_at": "2026-11-30T03:52:33Z"
+  },
+  {
+    "n": 27,
+    "slug": "touchscreen_gloves",
+    "title": "Why Your Phone Ignores Gloves 🧤 #shorts",
+    "topic": "Why phones ignore gloves (capacitive touchscreens)",
+    "category": "phones",
+    "date": "2026-11-30",
+    "video": "videos/hidden_mechanics_27_touchscreen_gloves.mp4",
+    "publish_at": "2026-12-02T18:00:00-05:00",
+    "sources": [
+      "https://www.sciencealert.com/how-does-a-touchscreen-actually-work",
+      "https://www.theregister.com/on-prem/2010/02/12/frosty-fanbois-navigate-iphone-with-sausage/1139139",
+      "https://www.gearpatrol.com/outdoors/a38804510/smartphone-compatible-gloves-explained/"
+    ],
+    "status": "scheduled",
+    "youtube_id": "pMIgibZuAI8",
+    "video_url": "https://youtube.com/shorts/pMIgibZuAI8",
+    "uploaded_at": "2026-12-01T03:56:40Z"
+  },
+  {
+    "n": 28,
+    "slug": "toilet_siphon",
+    "title": "Your Toilet Has No Pump. So How Does It Flush? 🚽 #shorts",
+    "topic": "How a toilet flushes without a pump (siphon)",
+    "category": "home",
+    "date": "2026-12-01",
+    "video": "videos/hidden_mechanics_28_toilet_siphon.mp4",
+    "publish_at": "2026-12-03T18:00:00-05:00",
+    "sources": [
+      "https://home.howstuffworks.com/toilet2.htm",
+      "https://assist.kohler.com/en/toilets-and-seats/How-a-Toilet-Flushes",
+      "https://www.thisoldhouse.com/plumbing/how-does-a-siphon-work"
+    ],
+    "status": "scheduled",
+    "youtube_id": "UYbHMeySUDg",
+    "video_url": "https://youtube.com/shorts/UYbHMeySUDg",
+    "uploaded_at": "2026-12-02T03:52:07Z"
+  },
+  {
+    "n": 29,
+    "slug": "elevator_cable",
+    "title": "What Happens If Your Elevator Cable Snaps? 🛗 #shorts",
+    "topic": "What happens if an elevator cable snaps (multiple ropes, overspeed governor, safety wedges, Otis 1854)",
+    "category": "buildings",
+    "date": "2026-12-02",
+    "video": "videos/hidden_mechanics_29_elevator_cable.mp4",
+    "publish_at": "2026-12-04T15:00:00-05:00",
+    "sources": [
+      "https://science.howstuffworks.com/science-vs-myth/everyday-myths/question730.htm",
+      "https://science.howstuffworks.com/transport/engines-equipment/elevator5.htm",
+      "https://www.britannica.com/topic/Elisha-Otis"
+    ],
+    "status": "ready"
+  }
 ]

@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",     "text": "What happens if your elevator cable snaps?"},
+    {"id": "ropes",    "text": "First, there isn't just one cable. Most elevators hang from four to eight, and one alone can usually hold the car."},
+    {"id": "governor", "text": "Up top, a wheel called a governor spins along with the car."},
+    {"id": "fly",      "text": "If the car drops too fast, weights inside fling outward and lock that wheel."},
+    {"id": "brakes",   "text": "That yanks the safety brakes. Steel wedges grab the rails, and the car stops."},
+    {"id": "otis",     "text": "Elisha Otis proved it in 1854. He rode a platform up and had the rope cut."}
+  ]
+}
