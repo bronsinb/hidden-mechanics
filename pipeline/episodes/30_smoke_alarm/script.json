@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",  "text": "Your smoke alarm might be radioactive."},
+    {"id": "speck", "text": "Many hide a tiny speck of americium inside a little chamber."},
+    {"id": "ions",  "text": "It fires alpha particles that turn the air into charged ions, so a tiny current flows."},
+    {"id": "smoke", "text": "Smoke drifts in, grabs those ions, the current drops, and the alarm screams."},
+    {"id": "safe",  "text": "Those particles only travel a few inches and stay sealed inside, so it's safe."},
+    {"id": "light", "text": "Other alarms use light instead: smoke scatters a beam onto a sensor."},
+    {"id": "label", "text": "So check the label on yours. If it says americium,"}
+  ]
+}

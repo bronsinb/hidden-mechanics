@@ -521,5 +521,21 @@
   "youtube_id": "hdSWxp-pyr8",
   "video_url": "https://youtube.com/shorts/hdSWxp-pyr8",
   "uploaded_at": "2026-12-03T03:53:43Z"
+ },
+ {
+  "n": 30,
+  "slug": "smoke_alarm",
+  "title": "Your Smoke Alarm Might Be Radioactive ☢️ #shorts",
+  "topic": "Why ionization smoke alarms contain radioactive americium-241 (alpha particles, ion current, smoke breaks the current) vs photoelectric alarms",
+  "category": "home safety",
+  "date": "2026-12-03",
+  "video": "videos/hidden_mechanics_30_smoke_alarm.mp4",
+  "publish_at": "2026-12-05T18:00:00-05:00",
+  "sources": [
+   "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html",
+   "https://19january2025snapshot.epa.gov/radtown/americium-ionization-smoke-detectors",
+   "https://chathamcountync.gov/government/departments-programs-a-h/fire-marshal/smoke-alarms-smoke-detectors/how-smoke-alarms-work"
+  ],
+  "status": "ready"
  }
 ]
