@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",     "text": "Flip a soda can over. Why is the bottom caved in?"},
+    {"id": "pressure", "text": "The fizz inside pushes outward at up to six times normal air pressure."},
+    {"id": "thin",     "text": "And the metal walls are thinner than a tenth of a millimeter."},
+    {"id": "flat",     "text": "A flat bottom would bulge out, and the can would rock on the table."},
+    {"id": "arch",     "text": "So the bottom is pressed into a dome. It works like an arch dam, holding back the push."},
+    {"id": "ring",     "text": "The can stands steady on a thin ring, and that's why the bottom is caved in."}
+  ]
+}

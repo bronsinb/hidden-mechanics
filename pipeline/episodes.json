@@ -540,5 +540,21 @@
   "youtube_id": "GXTWxfHevIo",
   "video_url": "https://youtube.com/shorts/GXTWxfHevIo",
   "uploaded_at": "2026-12-04T03:53:53Z"
+ },
+ {
+  "n": 31,
+  "slug": "soda_can_dome",
+  "title": "Why Is the Bottom of a Soda Can Caved In? 🥤 #shorts",
+  "topic": "Why the bottom of a soda can is domed (pressure, arch-dam shape, standing ring)",
+  "category": "packaging",
+  "date": "2026-12-04",
+  "video": "videos/hidden_mechanics_31_soda_can_dome.mp4",
+  "publish_at": "2026-12-06T18:00:00-05:00",
+  "sources": [
+   "https://csmonitor.com/2005/0408/p18s02-hfgn.html",
+   "https://csmonitor.com/Science/Science-Notebook/2015/0414/The-surprising-science-behind-the-aluminum-soda-can",
+   "https://www.foodrepublic.com/1632680/why-canned-soda-beveled-bottom/"
+  ],
+  "status": "ready"
  }
 ]
