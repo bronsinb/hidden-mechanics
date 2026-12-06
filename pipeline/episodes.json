@@ -559,5 +559,20 @@
   "youtube_id": "JbT6Y9Vgs5s",
   "video_url": "https://youtube.com/shorts/JbT6Y9Vgs5s",
   "uploaded_at": "2026-12-05T03:53:35Z"
+ },
+ {
+  "n": 32,
+  "slug": "key_lock",
+  "title": "Why Does Only YOUR Key Open Your Door? 🔑 #shorts",
+  "topic": "How a key opens a pin tumbler lock (spring-loaded split pin stacks, key cuts, shear line)",
+  "category": "home security",
+  "date": "2026-12-05",
+  "video": "videos/hidden_mechanics_32_key_lock.mp4",
+  "publish_at": "2026-12-07T19:00:00-05:00",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+   "https://home.howstuffworks.com/home-improvement/household-safety/lock-picking4.htm"
+  ],
+  "status": "ready"
  }
 ]

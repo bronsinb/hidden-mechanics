@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",  "text": "Why does only your key open your front door?"},
+    {"id": "pins",  "text": "Inside the lock are five or six stacks of tiny pins, pushed down by springs."},
+    {"id": "block", "text": "Each stack is split in two, and with no key, the top pins jam the turning core."},
+    {"id": "cuts",  "text": "The bumps on your key lift every stack to a different height."},
+    {"id": "line",  "text": "Only the right key lines up every split on the gap where the core turns."},
+    {"id": "turn",  "text": "Nothing blocks the gap, the core spins, and that's why only your key opens your door."}
+  ]
+}
