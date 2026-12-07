@@ -577,5 +577,21 @@
   "youtube_id": "FIfXmSN3AnA",
   "video_url": "https://youtube.com/shorts/FIfXmSN3AnA",
   "uploaded_at": "2026-12-06T03:53:00Z"
+ },
+ {
+  "n": 33,
+  "slug": "tape_measure_hook",
+  "title": "Why Is the Hook on Your Tape Measure Loose? 📏 #shorts",
+  "topic": "Why a tape measure's end hook is loose: it slides by its own thickness so zero is correct for both hooked (outside) and pushed (inside) measurements",
+  "category": "tools",
+  "date": "2026-12-06",
+  "video": "videos/hidden_mechanics_33_tape_measure_hook.mp4",
+  "publish_at": "2026-12-08T19:00:00-05:00",
+  "sources": [
+   "https://www.protoolreviews.com/why-does-a-tape-measure-hook-move-ask-ptr/",
+   "https://www.thisoldhouse.com/tools/21015038/what-makes-it-wiggle",
+   "https://patents.google.com/patent/US4466194A/enExample"
+  ],
+  "status": "ready"
  }
 ]

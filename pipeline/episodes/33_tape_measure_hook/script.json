@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",  "text": "Why is the hook on your tape measure loose? It's not broken."},
+    {"id": "two",   "text": "A tape can measure from two different sides of that hook."},
+    {"id": "pull",  "text": "Hook it over a board's edge and pull, and you measure from the hook's inner face."},
+    {"id": "push",  "text": "Press it against a wall, and you measure from its outer face."},
+    {"id": "slide", "text": "Those faces are one hook thickness apart, so the hook slides exactly that far."},
+    {"id": "zero",  "text": "Pulled out or pushed in, zero lands right at the edge. And that's why the hook is loose."}
+  ]
+}
