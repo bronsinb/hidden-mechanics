@@ -596,5 +596,20 @@
   "youtube_id": "K_6BuFMv5WE",
   "video_url": "https://youtube.com/shorts/K_6BuFMv5WE",
   "uploaded_at": "2026-12-07T03:53:08Z"
+ },
+ {
+  "n": 34,
+  "slug": "seatbelt_lock",
+  "title": "Why Does a Yank Lock Your Seatbelt? 🚗 #shorts",
+  "topic": "Why a seatbelt locks when yanked: emergency-locking retractor, spring spool + ratchet, centrifugal weight (belt-sensitive) and pendulum (vehicle-sensitive, braking/rollover tilt)",
+  "category": "cars",
+  "date": "2026-12-07",
+  "video": "videos/hidden_mechanics_34_seatbelt_lock.mp4",
+  "publish_at": "2026-12-09T18:00:00-05:00",
+  "sources": [
+   "https://auto.howstuffworks.com/car-driving-safety/safety-regulatory-devices/seatbelt3.htm",
+   "https://www.law.cornell.edu/cfr/text/49/571.209"
+  ],
+  "status": "ready"
  }
 ]

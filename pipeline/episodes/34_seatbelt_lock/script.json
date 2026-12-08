@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",     "text": "Pull your seatbelt slowly, it glides. Yank it, it locks. Why?"},
+    {"id": "spool",    "text": "The belt winds on a spring-loaded spool with a ring of teeth."},
+    {"id": "clutch",   "text": "Yank it, the spool spins fast, and a weight flings out, pushing a hook into the teeth."},
+    {"id": "pendulum", "text": "But crashes don't always yank. So there's a second trigger: a tiny pendulum."},
+    {"id": "swing",    "text": "Brake hard and it swings forward, jamming the same hook."},
+    {"id": "tip",      "text": "Even if the car tips over, it swings, so the belt locks, no matter how slowly you pull."}
+  ]
+}
