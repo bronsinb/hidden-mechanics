@@ -614,5 +614,21 @@
   "youtube_id": "gSQH8qOXWvQ",
   "video_url": "https://youtube.com/shorts/gSQH8qOXWvQ",
   "uploaded_at": "2026-12-08T03:55:27Z"
+ },
+ {
+  "n": 35,
+  "slug": "click_pen",
+  "title": "How Does a Click Pen Know Which Way to Go? 🖊️ #shorts",
+  "topic": "How a retractable click pen alternates tip out / tip in (rotating cam ring, notches of two depths)",
+  "category": "office & stationery",
+  "date": "2026-12-08",
+  "video": "videos/hidden_mechanics_35_click_pen.mp4",
+  "publish_at": "2026-12-10T18:00:00-05:00",
+  "sources": [
+   "https://copplestone.pages.cba.mit.edu/bistable_actuation/prototyping.html",
+   "https://thekidshouldseethis.com/post/how-does-a-retractable-ballpoint-click-pen-work",
+   "https://penvibe.com/how-pens-work/"
+  ],
+  "status": "ready"
  }
 ]

@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",    "text": "Click a pen, the tip pops out. Click the same way again, it hides. How?"},
+    {"id": "twist",   "text": "The button pushes a toothed ring, and slanted teeth twist it a bit every click."},
+    {"id": "notches", "text": "Inside the barrel are notches of two depths, short and deep, taking turns."},
+    {"id": "out",     "text": "Click, the ring twists onto a short notch, and the tip stays out."},
+    {"id": "in",      "text": "Click again, it twists into a deep slot, and the spring pushes the tip back in."},
+    {"id": "loop",    "text": "It's a tiny carousel, turning one step each time you click a pen."}
+  ]
+}
