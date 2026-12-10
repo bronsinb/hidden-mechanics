@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",  "text": "Your zipper has no glue and no magnets. So what holds it shut?"},
+    {"id": "teeth", "text": "Every tooth has a bump on one side and a hollow on the other."},
+    {"id": "close", "text": "Zip up, and the slider's Y-shaped channel squeezes the two rows together."},
+    {"id": "nest",  "text": "Each bump snaps into the hollow of the tooth across from it, like stacked cups."},
+    {"id": "hold",  "text": "Pull the sides straight apart, and every tooth hooks its neighbor."},
+    {"id": "open",  "text": "Only the slider's wedge can tilt them apart, one tooth at a time."},
+    {"id": "loop",  "text": "Tiny bumps in tiny hollows. That's what holds your zipper shut."}
+  ]
+}

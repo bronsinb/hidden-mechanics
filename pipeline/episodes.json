@@ -633,5 +633,21 @@
   "youtube_id": "D0nirbkbXII",
   "video_url": "https://youtube.com/shorts/D0nirbkbXII",
   "uploaded_at": "2026-12-09T03:53:11Z"
+ },
+ {
+  "n": 36,
+  "slug": "zipper",
+  "title": "Your Zipper Has No Glue. So What Holds It Shut? 🤐 #shorts",
+  "topic": "What holds a zipper shut: bump-and-hollow teeth nest like stacked cups, slider's Y-shaped channel meshes them, its wedge tilts them apart one at a time (Sundback 1910s)",
+  "category": "clothing",
+  "date": "2026-12-09",
+  "video": "videos/hidden_mechanics_36_zipper.mp4",
+  "publish_at": "2026-12-11T15:00:00-05:00",
+  "sources": [
+   "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm",
+   "https://en.wikipedia.org/wiki/Zipper",
+   "https://britannica.com/biography/Gideon-Sundback"
+  ],
+  "status": "ready"
  }
 ]
