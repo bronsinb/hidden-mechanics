@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",    "text": "A thermos keeps coffee hot and ice cold. How does it know which?"},
+    {"id": "walls",   "text": "It doesn't. It's really two bottles, one inside the other."},
+    {"id": "vacuum",  "text": "The air between them is pumped out, leaving a near vacuum."},
+    {"id": "conduct", "text": "No air means heat can't seep or swirl across the gap."},
+    {"id": "mirror",  "text": "And the shiny walls reflect back most of the heat that tries to glow across."},
+    {"id": "both",    "text": "So heat can't leave your coffee, or sneak into your ice."},
+    {"id": "loop",    "text": "It never picks a side. That's how a thermos keeps coffee hot and ice cold."}
+  ]
+}

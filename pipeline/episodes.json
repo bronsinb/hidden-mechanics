@@ -652,5 +652,22 @@
   "youtube_id": "zFzMQbpdM2I",
   "video_url": "https://youtube.com/shorts/zFzMQbpdM2I",
   "uploaded_at": "2026-12-10T03:53:08Z"
+ },
+ {
+  "n": 37,
+  "slug": "thermos",
+  "title": "How Does a Thermos Know Hot From Cold? ☕🧊 #shorts",
+  "topic": "How a thermos keeps coffee hot and ice cold: two walls with a near vacuum block conduction and convection, shiny walls reflect radiant heat, so heat can't cross either way (Dewar 1892)",
+  "category": "kitchen",
+  "date": "2026-12-10",
+  "video": "videos/hidden_mechanics_37_thermos.mp4",
+  "publish_at": "2026-12-12T18:00:00-05:00",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vacuum_flask",
+   "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+   "https://home.howstuffworks.com/thermos.htm",
+   "https://britannica.com/print/article/621382"
+  ],
+  "status": "ready"
  }
 ]
