@@ -672,5 +672,21 @@
   "youtube_id": "0lQ3yTrBjxo",
   "video_url": "https://youtube.com/shorts/0lQ3yTrBjxo",
   "uploaded_at": "2026-12-11T03:53:49Z"
+ },
+ {
+  "n": 38,
+  "slug": "piezo_lighter",
+  "title": "Your Click Lighter Has No Battery. So Where's the Spark? 🔥 #shorts",
+  "topic": "How a click lighter sparks with no battery: the click is a spring-loaded hammer striking a piezoelectric crystal, the sudden squeeze separates charge into thousands of volts, and a spark jumps a gap to light the gas",
+  "category": "home",
+  "date": "2026-12-11",
+  "video": "videos/hidden_mechanics_38_piezo_lighter.mp4",
+  "publish_at": "2026-12-13T18:00:00-05:00",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Piezo_ignition",
+   "https://home.howstuffworks.com/question383.htm",
+   "https://en.wikipedia.org/wiki/Gas_lighter"
+  ],
+  "status": "ready"
  }
 ]

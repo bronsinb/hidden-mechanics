@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",    "text": "This lighter has no battery. So where does the spark come from?"},
+    {"id": "click",   "text": "That click you hear? It's a tiny spring-loaded hammer."},
+    {"id": "hit",     "text": "Press the button and it smacks a small crystal."},
+    {"id": "squeeze", "text": "Squeeze certain crystals suddenly, and their electric charges get pushed apart."},
+    {"id": "volts",   "text": "One hit makes thousands of volts."},
+    {"id": "spark",   "text": "Enough to leap a tiny gap as a spark and light the gas."},
+    {"id": "loop",    "text": "Every click makes its own power. That's why this lighter has no battery."}
+  ]
+}
