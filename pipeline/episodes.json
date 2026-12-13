@@ -691,5 +691,21 @@
   "youtube_id": "wGi90hEbkBE",
   "video_url": "https://youtube.com/shorts/wGi90hEbkBE",
   "uploaded_at": "2026-12-12T03:54:19Z"
+ },
+ {
+  "n": 39,
+  "slug": "gas_nozzle",
+  "title": "Your Gas Nozzle Has No Electronics. So How Does It Know You're Full? ⛽ #shorts",
+  "topic": "How a gas pump nozzle knows the tank is full with no electronics: flowing fuel through a Venturi sucks air in through a tiny hole near the spout tip; when fuel covers the hole, suction builds, pulls a diaphragm that trips a latch, and a spring snaps the valve shut",
+  "category": "cars",
+  "date": "2026-12-12",
+  "video": "videos/hidden_mechanics_39_gas_nozzle.mp4",
+  "publish_at": "2026-12-14T19:00:00-05:00",
+  "sources": [
+   "https://www.hagerty.com/media/maintenance-and-tech/how-the-venturi-effect-enables-gas-pump-shutoffs-and-carburetors/",
+   "https://www.scienceabc.com/pure-sciences/how-does-the-gas-pump-automatically-shut-off-when-the-tank-is-full.html",
+   "https://abcnews.com/Technology/story?id=119483"
+  ],
+  "status": "ready"
  }
 ]

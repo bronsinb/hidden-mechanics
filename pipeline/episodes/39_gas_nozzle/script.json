@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",   "text": "This gas nozzle has no electronics. So how does it know your tank is full?"},
+    {"id": "hole",   "text": "See that tiny hole near the tip?"},
+    {"id": "air",    "text": "While fuel flows, it sucks air in through that hole, up a thin tube."},
+    {"id": "cover",  "text": "When the gas rises and covers the hole, the air gets cut off."},
+    {"id": "vacuum", "text": "Suction builds inside the handle and pulls on a rubber diaphragm."},
+    {"id": "snap",   "text": "That trips a latch, and a spring slams the valve shut. Click."},
+    {"id": "loop",   "text": "It's all done with air. That's why this nozzle needs no electronics."}
+  ]
+}

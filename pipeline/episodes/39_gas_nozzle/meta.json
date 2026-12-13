@@ -1,0 +1,21 @@
+{
+  "title": "Your Gas Nozzle Has No Electronics. So How Does It Know You're Full? ⛽ #shorts",
+  "description": "A standard gas pump nozzle shuts itself off when your tank is full, and it does it without any electronics. Near the tip of the spout there's a tiny hole connected to a thin tube that runs back into the handle. Fuel rushing through a narrow spot inside the handle (a Venturi) creates suction, which keeps pulling air in through that little hole. When the fuel in the filler neck rises and covers the hole, the air supply is cut off, so suction builds in a small chamber and pulls on a rubber diaphragm. The diaphragm trips a latch that was holding the valve open, and a spring snaps the valve shut: that's the click you hear. It's also why splashback can make the nozzle click off early. (Simplified diagram, not to scale.)\n\nFollow Hidden Mechanics for more everyday engineering, explained in under a minute.\n\n#gaspump #venturi #howitworks #engineering #shorts",
+  "tags": [
+    "gas pump",
+    "gas nozzle",
+    "automatic shut off",
+    "how does a gas pump know when to stop",
+    "venturi effect",
+    "fuel nozzle",
+    "gas station",
+    "how it works",
+    "everyday engineering",
+    "physics"
+  ],
+  "sources": [
+    "https://www.hagerty.com/media/maintenance-and-tech/how-the-venturi-effect-enables-gas-pump-shutoffs-and-carburetors/",
+    "https://www.scienceabc.com/pure-sciences/how-does-the-gas-pump-automatically-shut-off-when-the-tank-is-full.html",
+    "https://abcnews.com/Technology/story?id=119483"
+  ]
+}
