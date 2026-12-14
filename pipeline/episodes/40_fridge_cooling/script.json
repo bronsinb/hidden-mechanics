@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",  "text": "Your fridge doesn't make cold. So where does the heat inside go?"},
+    {"id": "pipe",  "text": "A special fluid loops through pipes, inside and out."},
+    {"id": "boil",  "text": "Inside, it's at low pressure, so it boils, soaking up heat from your food."},
+    {"id": "pump",  "text": "The compressor squeezes that vapor, making it hotter than your kitchen."},
+    {"id": "dump",  "text": "Coils outside the fridge dump that heat into the room."},
+    {"id": "door",  "text": "So leaving the door open won't cool your kitchen. It warms it."},
+    {"id": "loop",  "text": "It only moves heat. That's why your fridge doesn't make cold."}
+  ]
+}
