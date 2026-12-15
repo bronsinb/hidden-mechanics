@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",  "text": "One Christmas bulb dies. So why do the rest stay lit?"},
+    {"id": "row",   "text": "Classic mini lights share one wire, like beads on a string. One break should kill them all."},
+    {"id": "shunt", "text": "But under each filament hides a tiny backup wire, wrapped in insulation."},
+    {"id": "volt",  "text": "When the filament snaps, the outlet's full voltage lands on that one bulb."},
+    {"id": "burn",  "text": "That burns through the insulation, so the backup wire closes the circuit."},
+    {"id": "loop",  "text": "The catch? Every dead bulb makes the survivors run hotter, until another Christmas bulb dies."}
+  ]
+}

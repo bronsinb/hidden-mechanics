@@ -1,0 +1,12 @@
+{
+  "title": "One Christmas Bulb Dies. So Why Do the Rest Stay Lit? 🎄 #shorts",
+  "description": "Classic incandescent mini lights are wired in series: the same current passes through every bulb in the row, so one broken filament should turn the whole row off. The fix is hidden inside each bulb. Under the filament, a tiny backup wire called a shunt is wrapped around the two posts, with an insulating coating that keeps it out of the circuit. When the filament breaks, the full outlet voltage appears across that one dead bulb. That breaks through the shunt's coating, the shunt starts conducting, and the rest of the row stays lit. The catch: the remaining bulbs now share the same voltage between fewer bulbs, so each one runs a little hotter and wears out sooner. That's why it's worth unplugging the string and swapping dead bulbs quickly, with the same type. A loose or missing bulb is different: its shunt isn't in the circuit, so that row goes dark. Longer strings are several rows wired side by side, which is why sometimes only one section goes out. (Simplified diagram, not to scale. LED strings work differently.)\n\nFollow Hidden Mechanics for more everyday engineering, explained in under a minute.\n\n#christmaslights #christmas #howitworks #engineering #shorts",
+  "tags": ["christmas lights", "how christmas lights work", "christmas light shunt", "mini lights", "series circuit", "christmas tree lights", "burned out bulb", "how it works", "everyday engineering", "physics"],
+  "sources": [
+    "https://www.energy.gov/node/997476",
+    "https://people.howstuffworks.com/culture-traditions/holidays-christmas/christmas-lights.htm/printable",
+    "https://en.wikipedia.org/wiki/Antifuse",
+    "https://patents.google.com/patent/US6533437",
+    "https://www.homedepot.com/c/ah/how-to-fix-christmas-tree-lights/9ba683603be9fa5395fab9016011eac0"
+  ]
+}
