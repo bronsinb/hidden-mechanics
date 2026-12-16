@@ -750,5 +750,24 @@
   "youtube_id": "7Rk3NptS7Fo",
   "video_url": "https://youtube.com/shorts/7Rk3NptS7Fo",
   "uploaded_at": "2026-12-15T03:53:45Z"
+ },
+ {
+  "n": 42,
+  "slug": "toaster_lever",
+  "title": "Unplug Your Toaster and the Lever Won't Stay Down. Why? 🍞 #shorts",
+  "topic": "Why a toaster lever won't stay down unplugged: an electromagnet (not a latch) holds it against a spring until the dial's timer cuts the power",
+  "category": "kitchen",
+  "date": "2026-12-15",
+  "video": "videos/hidden_mechanics_42_toaster_lever.mp4",
+  "publish_at": "2026-12-17T18:00:00-05:00",
+  "sources": [
+   "https://www.ifixit.com/Wiki/Toaster_Will_Not_Stay_Down",
+   "https://www.ifixit.com/Guide/2---toasters---how-do-they-work/132261",
+   "https://electronics.howstuffworks.com/toaster4.htm",
+   "https://home.howstuffworks.com/toaster3.htm",
+   "https://www.ucl.ac.uk/engage/case-studies/2021/mar/what-are-numbers-toaster",
+   "https://hackaday.com/2019/03/27/the-surprising-tech-of-a-cheap-toaster"
+  ],
+  "status": "ready"
  }
 ]

@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",   "text": "Unplug your toaster, and the lever won't stay down. So what's holding it?"},
+    {"id": "magnet", "text": "No latch. Just an electromagnet: a coil that only grabs metal while power flows."},
+    {"id": "push",   "text": "Push down, and you stretch a spring, then switch on the heat and the magnet."},
+    {"id": "dial",   "text": "And that dial? It's not temperature. It's a timer, filling a tiny capacitor."},
+    {"id": "pop",    "text": "Once it's charged, the magnet lets go, and the spring fires your toast up."},
+    {"id": "loop",   "text": "No power, no magnet. So the lever won't stay down when you unplug your toaster."}
+  ]
+}

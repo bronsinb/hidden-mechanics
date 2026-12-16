@@ -1,0 +1,24 @@
+{
+  "title": "Unplug Your Toaster and the Lever Won't Stay Down. Why? 🍞 #shorts",
+  "description": "Try it: unplug a typical electric pop-up toaster, push the lever, and it springs right back up. That's because there's usually no mechanical latch holding it. Pushing the lever lowers the bread, stretches a spring and closes a switch. The switch powers the heating wires, a timer circuit and a small electromagnet, and that electromagnet grabs a metal plate on the lever to hold your toast down. In the classic circuit, the browning dial isn't a temperature setting: it's a variable resistor that changes how quickly a capacitor charges. When the capacitor reaches a set voltage, the circuit cuts power to the electromagnet, the spring lifts the toast, and the heat switches off. No power means no magnet, so the lever can't stay down. (Simplified diagram, not to scale. Designs vary: some newer toasters use a digital timer chip, and older ones can work differently. Unplug your toaster before cleaning it, and never put metal inside.)\n\nFollow Hidden Mechanics for more everyday engineering, explained in under a minute.\n\n#toaster #howitworks #engineering #kitchen #shorts",
+  "tags": [
+    "toaster",
+    "how a toaster works",
+    "toaster lever won't stay down",
+    "electromagnet",
+    "capacitor",
+    "toaster dial numbers",
+    "kitchen appliances",
+    "how it works",
+    "everyday engineering",
+    "physics"
+  ],
+  "sources": [
+    "https://www.ifixit.com/Wiki/Toaster_Will_Not_Stay_Down",
+    "https://www.ifixit.com/Guide/2---toasters---how-do-they-work/132261",
+    "https://electronics.howstuffworks.com/toaster4.htm",
+    "https://home.howstuffworks.com/toaster3.htm",
+    "https://www.ucl.ac.uk/engage/case-studies/2021/mar/what-are-numbers-toaster",
+    "https://hackaday.com/2019/03/27/the-surprising-tech-of-a-cheap-toaster"
+  ]
+}
