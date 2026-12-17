@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",  "text": "Your candle's wick isn't the fuel. So what's actually burning?"},
+    {"id": "melt",  "text": "The wax. The flame melts a small pool, and the wick soaks it up like a paper towel."},
+    {"id": "gas",   "text": "Near the top, heat turns that liquid into gas. And the gas is what burns."},
+    {"id": "cool",  "text": "It even protects the wick: wax turning to gas carries heat away."},
+    {"id": "smoke", "text": "Want proof? Blow it out. That white smoke is unburned wax."},
+    {"id": "jump",  "text": "Light just the smoke, and the flame jumps back down to the candle."},
+    {"id": "loop",  "text": "You never touched it. Because your candle's wick isn't the fuel."}
+  ]
+}

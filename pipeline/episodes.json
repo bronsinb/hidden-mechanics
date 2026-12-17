@@ -772,5 +772,21 @@
   "youtube_id": "CXFUznWqQbM",
   "video_url": "https://youtube.com/shorts/CXFUznWqQbM",
   "uploaded_at": "2026-12-16T03:53:47Z"
+ },
+ {
+  "n": 43,
+  "slug": "candle_wick",
+  "title": "Your Candle's Wick Isn't the Fuel. So What's Burning? 🕯️ #shorts",
+  "topic": "Why a candle's wick isn't the fuel: melted wax climbs the wick, turns to vapor and burns; lighting the white smoke relights it",
+  "category": "household",
+  "date": "2026-12-16",
+  "video": "videos/hidden_mechanics_43_candle_wick.mp4",
+  "publish_at": "2026-12-18T15:00:00-05:00",
+  "sources": [
+   "https://www.candles.org/candle-science",
+   "https://home.howstuffworks.com/question267.htm",
+   "https://www.scientificamerican.com/article/make-a-candle-flame-jump/"
+  ],
+  "status": "ready"
  }
 ]
