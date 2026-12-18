@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",  "text": "Push a shopping cart too far, and one wheel just freezes. How does it know?"},
+    {"id": "wire",  "text": "A wire is buried around the parking lot, carrying a faint signal."},
+    {"id": "coil",  "text": "A tiny coil inside the wheel listens for it."},
+    {"id": "weak",  "text": "The signal is weak on purpose, so the wheel only hears it right over the wire."},
+    {"id": "lock",  "text": "Then a little motor drives a brake inside the wheel. Locked."},
+    {"id": "stuck", "text": "It stays that way until a worker unlocks it with a remote."},
+    {"id": "loop",  "text": "An invisible fence, waiting for the next person who tries to..."}
+  ]
+}

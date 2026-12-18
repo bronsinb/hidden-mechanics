@@ -1,0 +1,11 @@
+{
+  "title": "Push a Shopping Cart Too Far and the Wheel Freezes. How? 🛒 #shorts",
+  "description": "Many stores protect their shopping carts with locking wheels. A wire buried around the edge of the parking lot carries a faint, low-frequency signal. A small coil inside the cart's wheel acts as an antenna and listens for it. The signal is deliberately weak, so the wheel only picks it up when it rolls right over the wire. When it does, the wheel's electronics run a little motor that drives a brake inside the wheel, and the wheel stops turning. It usually stays locked until a store worker unlocks it with a handheld remote. (Simplified diagram, not to scale. Systems vary by maker: some also use a second wire or signal to reset the wheels near the store.)\n\nFollow Hidden Mechanics for more everyday engineering, explained in under a minute.\n\n#shoppingcart #howitworks #engineering #technology #shorts",
+  "tags": ["shopping cart", "shopping cart wheel lock", "why shopping cart wheels lock", "cart lock", "buried wire", "anti theft", "how it works", "everyday engineering", "everyday science", "retail tech"],
+  "sources": [
+    "https://wweek.com/news/dr-know/2022/05/15/how-do-anti-theft-wheel-locks-on-shopping-carts-know-to-trip-at-the-edge-of-the-parking-lot",
+    "https://computer.rip/2022-08-22-preventing-loss-dot-jp2.html",
+    "https://hackaday.com/2025/02/28/tech-in-plain-sight-shopping-cart-locks",
+    "https://patents.google.com/patent/US7420461"
+  ]
+}

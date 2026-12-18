@@ -791,5 +791,22 @@
   "youtube_id": "kwMFIpd0WZE",
   "video_url": "https://youtube.com/shorts/kwMFIpd0WZE",
   "uploaded_at": "2026-12-17T03:54:27Z"
+ },
+ {
+  "n": 44,
+  "slug": "cart_wheel_lock",
+  "title": "Push a Shopping Cart Too Far and the Wheel Freezes. How? 🛒 #shorts",
+  "topic": "How shopping cart wheels lock at the edge of the parking lot",
+  "category": "stores & retail",
+  "date": "2026-12-17",
+  "video": "videos/hidden_mechanics_44_cart_wheel_lock.mp4",
+  "publish_at": "2026-12-19T18:00:00-05:00",
+  "sources": [
+   "https://wweek.com/news/dr-know/2022/05/15/how-do-anti-theft-wheel-locks-on-shopping-carts-know-to-trip-at-the-edge-of-the-parking-lot",
+   "https://computer.rip/2022-08-22-preventing-loss-dot-jp2.html",
+   "https://hackaday.com/2025/02/28/tech-in-plain-sight-shopping-cart-locks",
+   "https://patents.google.com/patent/US7420461"
+  ],
+  "status": "ready"
  }
 ]
