@@ -811,5 +811,23 @@
   "youtube_id": "hKpSGirnpPc",
   "video_url": "https://youtube.com/shorts/hKpSGirnpPc",
   "uploaded_at": "2026-12-18T03:55:13Z"
+ },
+ {
+  "n": 45,
+  "slug": "gfci_outlet",
+  "title": "Your Bathroom Outlet Has 2 Buttons. What's It Watching? 🔌 #shorts",
+  "topic": "How a GFCI outlet (TEST/RESET buttons) detects leaking current and cuts the power",
+  "category": "home electrical",
+  "date": "2026-12-18",
+  "video": "videos/hidden_mechanics_45_gfci_outlet.mp4",
+  "publish_at": "2026-12-20T18:00:00-05:00",
+  "sources": [
+   "https://osha.gov/etools/construction/electrical-incidents/ground-fault-circuit-interrupters",
+   "https://commons.bcit.ca/physics-resources/physics-demonstration-manual/electromagnetism/dem84-ground-fault-circuit-interrupter/",
+   "https://hyperphysics.gsu.edu/hbase/electric/gfi.html",
+   "https://home.howstuffworks.com/question117.htm",
+   "https://www.ecmweb.com/basics/how-gfcis-work"
+  ],
+  "status": "ready"
  }
 ]

@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",  "text": "Your bathroom outlet has two buttons. So what is it watching?"},
+    {"id": "flow",  "text": "Power goes out on one wire and comes back on the other. Normally, the exact same amount."},
+    {"id": "ring",  "text": "Both wires pass through a tiny magnetic ring. Their fields cancel, so the ring feels nothing."},
+    {"id": "leak",  "text": "But if current sneaks out through water, or through you, less comes back."},
+    {"id": "trip",  "text": "Miss just five milliamps, and a coil snaps the power off in as little as a fortieth of a second."},
+    {"id": "loop",  "text": "It's not watching the power. It's watching for you."}
+  ]
+}

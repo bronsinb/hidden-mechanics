@@ -1,0 +1,23 @@
+{
+  "title": "Your Bathroom Outlet Has 2 Buttons. What's It Watching? 🔌 #shorts",
+  "description": "The outlet with TEST and RESET buttons in your bathroom or kitchen is a GFCI (ground-fault circuit interrupter). It compares the current going out to your device on one wire with the current coming back on the other. Normally they are the same. Both wires pass through a small magnetic ring: equal and opposite currents make magnetic fields that cancel, so the ring senses nothing. If some current leaks out another way, through water or through a person to ground, less comes back, the fields stop cancelling, and the ring picks up the difference. When the difference reaches about 5 milliamps, a trip coil opens the contacts and cuts the power, in as little as 1/40 of a second (OSHA). (Simplified diagram, not to scale. Press TEST now and then to check yours still trips.)\n\nFollow Hidden Mechanics for more everyday engineering, explained in under a minute.\n\n#gfci #howitworks #electricity #engineering #shorts",
+  "tags": [
+    "gfci",
+    "gfci outlet",
+    "how gfci works",
+    "test reset outlet",
+    "ground fault circuit interrupter",
+    "bathroom outlet",
+    "electrical safety",
+    "how it works",
+    "everyday engineering",
+    "everyday science"
+  ],
+  "sources": [
+    "https://osha.gov/etools/construction/electrical-incidents/ground-fault-circuit-interrupters",
+    "https://commons.bcit.ca/physics-resources/physics-demonstration-manual/electromagnetism/dem84-ground-fault-circuit-interrupter/",
+    "https://hyperphysics.gsu.edu/hbase/electric/gfi.html",
+    "https://home.howstuffworks.com/question117.htm",
+    "https://www.ecmweb.com/basics/how-gfcis-work"
+  ]
+}
