@@ -832,5 +832,24 @@
   "youtube_id": "hVfQgyHelxQ",
   "video_url": "https://youtube.com/shorts/hVfQgyHelxQ",
   "uploaded_at": "2026-12-19T03:55:34Z"
+ },
+ {
+  "n": 46,
+  "slug": "coin_validator",
+  "title": "A Vending Machine Can't See Your Coin. So How Does It Spot a Fake? 🪙 #shorts",
+  "topic": "How a vending machine's coin acceptor spots fake coins (coil, eddy currents, electromagnetic signature; golden dollar alloy matched to the Susan B. Anthony)",
+  "category": "money & machines",
+  "date": "2026-12-19",
+  "video": "videos/hidden_mechanics_46_coin_validator.mp4",
+  "publish_at": "2026-12-21T19:00:00-05:00",
+  "sources": [
+   "https://www.sciencenews.org/?p=27144",
+   "https://en.wikipedia.org/wiki/Golden_Dollar",
+   "https://copper.org/publications/newsletters/discover/2000/Ct89/newcoin.php",
+   "https://patents.google.com/patent/US7537099",
+   "https://patents.google.com/patent/US4448297",
+   "https://gizmodo.com/how-do-vending-machines-tell-the-difference-between-fak-1766392922"
+  ],
+  "status": "ready"
  }
 ]

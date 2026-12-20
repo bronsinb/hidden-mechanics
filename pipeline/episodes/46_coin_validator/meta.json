@@ -1,0 +1,24 @@
+{
+  "title": "A Vending Machine Can't See Your Coin. So How Does It Spot a Fake? 🪙 #shorts",
+  "description": "A vending machine's coin acceptor doesn't look at your coin. It rolls the coin past a coil carrying an alternating current. The coil's changing magnetic field makes small swirling currents (eddy currents) flow inside the metal, and those currents push back on the coil's field. How strongly depends on the alloy and how the coin is built, which gives each coin an electromagnetic signature. If the reading doesn't match a real coin, a gate diverts the coin to the coin return. That is also why the US golden dollar (Sacagawea, 2000) is a copper core clad in manganese brass: the alloy was chosen so coin acceptors would read it like the silver-colored Susan B. Anthony dollar it replaced. Many machines also check size with sensors. (Simplified diagram, not to scale; real acceptors differ by maker.)\n\nFollow Hidden Mechanics for more everyday engineering, explained in under a minute.\n\n#vendingmachine #coins #howitworks #engineering #shorts",
+  "tags": [
+    "vending machine",
+    "coin acceptor",
+    "how vending machines detect fake coins",
+    "coin validator",
+    "eddy currents",
+    "electromagnetic signature",
+    "sacagawea dollar",
+    "golden dollar",
+    "how it works",
+    "everyday engineering"
+  ],
+  "sources": [
+    "https://www.sciencenews.org/?p=27144",
+    "https://en.wikipedia.org/wiki/Golden_Dollar",
+    "https://copper.org/publications/newsletters/discover/2000/Ct89/newcoin.php",
+    "https://patents.google.com/patent/US7537099",
+    "https://patents.google.com/patent/US4448297",
+    "https://gizmodo.com/how-do-vending-machines-tell-the-difference-between-fak-1766392922"
+  ]
+}

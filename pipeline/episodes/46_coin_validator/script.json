@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",   "text": "A vending machine can't see your coin. So how does it spot a fake?"},
+    {"id": "coil",   "text": "As the coin rolls in, it passes a coil whose magnetic field makes tiny currents swirl inside the metal."},
+    {"id": "sig",    "text": "Every metal pushes back differently. That's its electromagnetic signature."},
+    {"id": "reject", "text": "Wrong signature, and a gate flips the coin to the return cup."},
+    {"id": "dollar", "text": "The golden dollar's brass was tuned so machines would read it like the old silver dollar."},
+    {"id": "loop",   "text": "It doesn't see your coin. It feels it. And that's how it spots a fake."}
+  ]
+}
