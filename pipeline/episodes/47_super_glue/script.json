@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",  "text": "Super glue sticks to almost everything. So why doesn't it stick to its own tube?"},
+    {"id": "wait",  "text": "Because inside, it isn't glue yet. Just loose liquid molecules, waiting for one thing."},
+    {"id": "water", "text": "Water. Almost every surface wears an invisible film of it."},
+    {"id": "chain", "text": "The moment they touch, the molecules snap into long chains. In seconds, liquid turns to solid plastic."},
+    {"id": "skin",  "text": "That's why it grabs your fingers so fast. Skin is warm and moist."},
+    {"id": "loop",  "text": "But a sealed tube stays dry inside. No water, no chains. So it never sticks to its own tube."}
+  ]
+}

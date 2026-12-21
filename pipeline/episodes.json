@@ -854,5 +854,23 @@
   "youtube_id": "zqIZr-JAPMY",
   "video_url": "https://youtube.com/shorts/zqIZr-JAPMY",
   "uploaded_at": "2026-12-20T03:55:17Z"
+ },
+ {
+  "n": 47,
+  "slug": "super_glue",
+  "title": "Super Glue Sticks to Everything. So Why Not Its Own Tube? 🧴 #shorts",
+  "topic": "Why super glue (cyanoacrylate) doesn't stick to its own tube: water triggers it to polymerize",
+  "category": "adhesives & chemistry",
+  "date": "2026-12-20",
+  "video": "videos/hidden_mechanics_47_super_glue.mp4",
+  "publish_at": "2026-12-22T19:00:00-05:00",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cyanoacrylate",
+   "https://www.ipm.org/show/amomentofscience/2019-09-13/super-glue",
+   "https://www.physlink.com/Education/askexperts/ae285.cfm",
+   "https://www.chm.bris.ac.uk/~paulmay/webprojects2002/hull/page4.htm",
+   "https://home.howstuffworks.com/why-is-super-glue-strong.htm"
+  ],
+  "status": "ready"
  }
 ]
