@@ -1,0 +1,12 @@
+{
+  "title": "Your Tap-to-Pay Card Has No Battery. So How Does It Talk? 💳 #shorts",
+  "description": "A tap-to-pay card has no battery, yet it talks to the store's reader in a moment. The trick is hidden in the plastic: a loop of thin wire joined to a tiny chip. The reader gives off a magnetic field that alternates 13.56 million times a second. Hold the card within a few centimeters and that field pushes a current around the loop (induction), which powers the chip. The chip wakes up and answers with a cryptographic code made for that one purchase, so a copied code can't simply be replayed. Pull the card away and the chip loses power. (Simplified diagram, not to scale. The code shown is made up.)\n\nFollow Hidden Mechanics for more everyday engineering, explained in under a minute.\n\n#taptopay #nfc #howitworks #engineering #shorts",
+  "tags": ["tap to pay", "contactless card", "how tap to pay works", "NFC", "credit card chip", "induction", "RFID", "how it works", "everyday engineering"],
+  "sources": [
+    "https://money.howstuffworks.com/blink.htm",
+    "https://arxiv.org/pdf/1507.06427",
+    "https://www.nasdaq.com/articles/contactless-cards-how-they-work-2017-11-13",
+    "https://www.mastercard.com/contactless/doc/MasterCardContactless_SecurityFactSheet_2015.pdf",
+    "https://pscu.com/contactless-faqs"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",  "text": "Your tap to pay card has no battery. So how does it talk to the reader?"},
+    {"id": "wire",  "text": "Hidden inside the plastic is a loop of thin wire, joined to a tiny chip."},
+    {"id": "field", "text": "The reader gives off a magnetic field that flips back and forth millions of times a second."},
+    {"id": "power", "text": "Bring the card close, and that field pushes electricity around the loop. The chip wakes up."},
+    {"id": "code",  "text": "It answers with a code made for this one purchase. Copied later, it's useless."},
+    {"id": "loop",  "text": "Pull away, and the chip goes dead. The reader was the battery all along. That's how your card talks without one."}
+  ]
+}
