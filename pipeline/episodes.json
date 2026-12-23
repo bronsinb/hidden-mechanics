@@ -896,5 +896,23 @@
   "youtube_id": "PjYTa1CD3cQ",
   "video_url": "https://youtube.com/shorts/PjYTa1CD3cQ",
   "uploaded_at": "2026-12-22T03:54:34Z"
+ },
+ {
+  "n": 49,
+  "slug": "musical_card",
+  "title": "Open This Card and It Sings. So How Does It Know? 🎶 #shorts",
+  "topic": "How a musical greeting card knows it was opened: plastic strip across the fold slides out from between two contacts and completes the circuit",
+  "category": "gifts & novelties",
+  "date": "2026-12-22",
+  "video": "videos/hidden_mechanics_49_musical_card.mp4",
+  "publish_at": "2026-12-24T18:00:00-05:00",
+  "sources": [
+   "https://patents.google.com/patent/US20100263243A2/en",
+   "https://shinyltd.com/make-your-own-music-greeting-cards/",
+   "https://mitxela.com/projects/musical_card",
+   "https://patents.justia.com/patent/20140208622",
+   "https://patents.google.com/patent/US7634864"
+  ],
+  "status": "ready"
  }
 ]

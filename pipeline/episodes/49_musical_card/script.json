@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",  "text": "Open a musical card and it sings. But how does it know you opened it?"},
+    {"id": "peel",  "text": "Under the paper, there's a coin battery, a chip, and a flat little speaker."},
+    {"id": "strip", "text": "And in many cards, a plastic strip, running across the fold."},
+    {"id": "shut",  "text": "Card closed, the strip sits between two metal contacts. Plastic blocks electricity, so no sound."},
+    {"id": "open",  "text": "Open it, and the fold pulls the strip out. Metal touches metal, power flows, and the chip plays."},
+    {"id": "close", "text": "Close it, the strip slides back. Silence."},
+    {"id": "loop",  "text": "So the card never sees you. You flip its switch, every time you open it."}
+  ]
+}
