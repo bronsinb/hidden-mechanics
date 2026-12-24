@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",  "text": "Snow globe snow falls in slow motion. So what's slowing it down?"},
+    {"id": "race",  "text": "In plain water, the same flakes sink faster. The show's over too soon."},
+    {"id": "syrup", "text": "So many makers mix in glycerin, a clear, syrupy liquid you can't see."},
+    {"id": "drag",  "text": "Gravity pulls each flake down. Thicker liquid pushes back harder, so it drifts."},
+    {"id": "lamp",  "text": "And the Vienna mechanic behind it wasn't making a toy. He wanted a brighter lamp for surgeons."},
+    {"id": "flop",  "text": "He poured white flakes into a glass globe of water. The lamp flopped."},
+    {"id": "loop",  "text": "But the flakes drifted down, just like snow. And that became his snow globe."}
+  ]
+}

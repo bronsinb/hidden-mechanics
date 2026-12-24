@@ -917,5 +917,23 @@
   "youtube_id": "XRkyKNwWahQ",
   "video_url": "https://youtube.com/shorts/XRkyKNwWahQ",
   "uploaded_at": "2026-12-23T03:56:48Z"
+ },
+ {
+  "n": 50,
+  "slug": "snow_globe",
+  "title": "Snow Globe Snow Falls in Slow Motion. What's Slowing It Down? ❄️ #shorts",
+  "topic": "Snow globe: glycerin thickens the water so drag slows the flakes; Erwin Perzy's surgical-lamp experiment in Vienna, 1900",
+  "category": "toys & decorations",
+  "date": "2026-12-23",
+  "video": "videos/hidden_mechanics_50_snow_globe.mp4",
+  "publish_at": "2026-12-25T15:00:00-05:00",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Snow_globe",
+   "https://www.mentalfloss.com/article/71983/brief-history-snow-globes",
+   "https://www.smithsonianmag.com/innovation/how-an-experiment-to-amplify-light-in-hospital-operating-rooms-led-to-the-accidental-invention-of-the-snow-globe-180985742/",
+   "https://alliancechemical.com/blogs/articles/how-to-make-a-diy-snow-globe-glycerin-ratio",
+   "https://askdruniverse.wsu.edu/2019/12/26/make-snow-globe/"
+  ],
+  "status": "ready"
  }
 ]
