@@ -231,8 +231,54 @@ def outro(c, t):
     text(c, "HIDDEN MECHANICS", 540, 1060, 92, WHITE, "black", a=cta)
     text(c, "Follow for more", 540, 1140, 46, YEL, "xbold", a=cta)
 
+# ---------- realistic opening clip (optional) ----------
+CLIP = None      # {"dir", "n", "dur", "title"}; None = fully animated short
+CLIP_FADE = 0.2  # cross-fade from the clip into the animation
+
+def load_clip(ep):
+    """Use EP/hook.mp4 as the opening shot if script.json has {"hook_clip": {"dur": 2.6, "title": ["LINE 1", "LINE 2"]}}.
+    A missing hook.mp4 is fine: the short simply opens on the animation."""
+    global CLIP
+    CLIP = None
+    cfg = json.load(open(f"{ep}/script.json")).get("hook_clip")
+    src = f"{ep}/hook.mp4"
+    if not cfg or not os.path.exists(src): return
+    d = f"{ep}/clip"
+    stamp = f"{d}/stamp.txt"
+    want = f"{os.path.getmtime(src)} {os.path.getsize(src)} {cfg.get('start', 0)}"
+    if not os.path.exists(stamp) or open(stamp).read() != want:
+        os.makedirs(d, exist_ok=True)
+        for f in os.listdir(d): os.remove(f"{d}/{f}")
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(cfg.get("start", 0)), "-i", src, "-vf",
+                        f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},unsharp=5:5:0.5",
+                        "-t", "5", f"{d}/%04d.png"], check=True)
+        open(stamp, "w").write(want)
+    n = len([f for f in os.listdir(d) if f.endswith(".png")])
+    if n: CLIP = {"dir": d, "n": n, "dur": min(cfg.get("dur", 2.6), n / FPS), "title": cfg["title"]}
+
+def clip_alpha(t):
+    return 0.0 if CLIP is None else 1 - pr(t, CLIP["dur"] - CLIP_FADE, CLIP_FADE)
+
+def draw_clip(c, t):
+    a = clip_alpha(t)
+    if a <= 0: return
+    i = min(CLIP["n"], int(t * FPS + 1e-6) + 1)
+    img = cairo.ImageSurface.create_from_png(f"{CLIP['dir']}/{i:04d}.png")
+    c.push_group()
+    c.set_source_surface(img, 0, 0); c.paint()
+    for y0, y1, k in ((0, 560, 0.72), (H, 1180, 0.62)):       # darken behind the title and the captions
+        g = cairo.LinearGradient(0, y0, 0, y1)
+        g.add_color_stop_rgba(0, 0.01, 0.02, 0.05, k); g.add_color_stop_rgba(1, 0.01, 0.02, 0.05, 0)
+        c.set_source(g); c.paint()
+    s = 1.08 - 0.08 * eout(pr(t, 0.0, 0.3))
+    for y, line, size, col in ((250, CLIP["title"][0], 74, WHITE), (345, CLIP["title"][1], 66, YEL)):
+        c.save(); c.translate(540, y); safe_scale(c, s, s)
+        text(c, line, 0, 0, size, col, "black", stroke=14); c.restore()
+    c.pop_group_to_source(); c.paint_with_alpha(a)
+
 def frame(c, t, scene_draw):
     background(c)
-    scene_draw(c, t)
+    if clip_alpha(t) < 1: scene_draw(c, t)
     outro(c, t)
+    draw_clip(c, t)
     captions(c, t)
