@@ -8,7 +8,6 @@
 
 EP_DIR holds script.json and scenes.py. scenes.py defines draw(c, t) and may define
 SFX(): a list of (seconds, cue_name) using names from hm.mix.CUES.
-Optional realistic opening: put hook.mp4 in EP_DIR and a "hook_clip" block in script.json (see PIPELINE.md step 3b).
 """
 import sys, os, math, subprocess, importlib.util, json
 import cairo
@@ -22,7 +21,6 @@ def load_scenes(ep):
     spec = importlib.util.spec_from_file_location("episode_scenes", f"{ep}/scenes.py")
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
-    core.load_clip(ep)
     return mod
 
 

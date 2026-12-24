@@ -58,7 +58,7 @@ def upload(tok, ep):
     path = os.path.join(ROOT, ep["video"])
     size = os.path.getsize(path)
     now = dt.datetime.now(dt.timezone.utc)
-    status = {"selfDeclaredMadeForKids": False, "containsSyntheticMedia": bool(meta.get("synthetic_media")), "embeddable": True,
+    status = {"selfDeclaredMadeForKids": False, "containsSyntheticMedia": False, "embeddable": True,
               "license": "youtube", "publicStatsViewable": True}
     pub = ep.get("publish_at")
     pub_t = dt.datetime.fromisoformat(pub) if pub else None
