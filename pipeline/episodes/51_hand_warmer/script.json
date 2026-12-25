@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook",   "text": "Your hand warmer has no battery. So what's making it hot?"},
+    {"id": "open",   "text": "Tear the wrapper, and air slips in through tiny holes."},
+    {"id": "rust",   "text": "Inside is iron powder. Oxygen hits it, and it starts to rust."},
+    {"id": "nail",   "text": "A rusting nail makes heat too, just too slowly to feel."},
+    {"id": "powder", "text": "But powder has way more surface, and salt water speeds it up."},
+    {"id": "jerky",  "text": "That packet in your beef jerky? Often the same trick, eating oxygen."},
+    {"id": "loop",   "text": "So zip your warmer in an airtight bag, and it pauses. Let air in, and it heats back up."}
+  ]
+}

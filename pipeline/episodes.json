@@ -938,5 +938,25 @@
   "youtube_id": "NHWnquFJoyI",
   "video_url": "https://youtube.com/shorts/NHWnquFJoyI",
   "uploaded_at": "2026-12-24T03:54:36Z"
+ },
+ {
+  "n": 51,
+  "slug": "hand_warmer",
+  "title": "Your Hand Warmer Has No Battery. So What's Making It Hot? 🔥 #shorts",
+  "topic": "Disposable hand warmer: iron powder rusting in air, surface area plus salt and water; oxygen absorber packets; airtight bag pauses it",
+  "category": "winter gear",
+  "date": "2026-12-24",
+  "video": "videos/hidden_mechanics_51_hand_warmer.mp4",
+  "publish_at": "2026-12-26T18:00:00-05:00",
+  "sources": [
+   "https://science.howstuffworks.com/disposable-hand-warmers.htm",
+   "https://en.wikipedia.org/wiki/Hand_warmer",
+   "https://www.inkl.com/news/how-do-instant-heat-packs-work-a-chemist-explains",
+   "https://www.pbs.org/weta/roughscience/series3/ice/handwarmers.html",
+   "https://www.foodbusinessnews.net/articles/13577-packet-protection-for-meat-snacks",
+   "https://foodal.com/knowledge/things-that-preserve/oxygen-absorbers/",
+   "https://www.mentalfloss.com/live-smarter/hacks-tips/extend-your-hand-warmers"
+  ],
+  "status": "ready"
  }
 ]
