@@ -961,5 +961,23 @@
   "youtube_id": "8f1T27bJnfI",
   "video_url": "https://youtube.com/shorts/8f1T27bJnfI",
   "uploaded_at": "2026-12-25T03:58:58Z"
+ },
+ {
+  "n": 52,
+  "slug": "windshield_dots",
+  "title": "Your Windshield Has Tiny Black Dots. What Are They Hiding? 🚗 #shorts",
+  "topic": "Black dots on windshields: the frit band shields the urethane glue from UV, shrinking dots soften the heat step that can distort the view; passenger airbags brace against the glued-in glass",
+  "category": "cars",
+  "date": "2026-12-25",
+  "video": "videos/hidden_mechanics_52_windshield_dots.mp4",
+  "publish_at": "2026-12-27T18:00:00-05:00",
+  "sources": [
+   "https://www.motor1.com/news/803150/why-car-windshields-have-black-dots/",
+   "https://hackaday.com/2024/01/18/tech-in-plain-sight-windshield-frit",
+   "https://www.mentalfloss.com/transportation/cars-trucks/reason-for-tiny-black-dots-car-windshield",
+   "https://www.jalopnik.com/2068189/why-automakers-switched-glued-windshields/",
+   "https://www.cbsnews.com/minnesota/news/windshield-installation-a-matter-of-life-death/"
+  ],
+  "status": "ready"
  }
 ]

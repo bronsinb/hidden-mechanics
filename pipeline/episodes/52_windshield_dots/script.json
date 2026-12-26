@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook", "text": "Your windshield has tiny black dots. What are they hiding?"},
+    {"id": "glue", "text": "Behind that black band is the glue holding your windshield in."},
+    {"id": "sun",  "text": "Sunlight breaks that glue down, so the band is its sunscreen."},
+    {"id": "heat", "text": "But black glass heats up faster than clear, and that can warp your view."},
+    {"id": "dots", "text": "So the dots shrink as they go, fading that heat out gently."},
+    {"id": "bag",  "text": "And that glue matters. Many passenger airbags push off the windshield."},
+    {"id": "loop", "text": "So the glass has to stay put. Guarding its glue? That band of tiny black dots."}
+  ]
+}
