@@ -13,6 +13,9 @@ Home of everything: GitHub repo **bronsinb/hidden-mechanics** (public). Attach i
 Uploading is done by GitHub Actions (`.github/workflows/publish.yml` -> `pipeline/publish.py`) with the official YouTube Data API. It needs no Mac and no browser. Secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN are set in the repo (Bronsin set them; never ask for or print them).
 Bronsin's Chrome (Claude in Chrome, signed into the channel) is only a **fallback** uploader and for channel-page edits.
 
+## Two formats since Dec 27, 2026
+**Even episode numbers: Hex, the robot host. Odd numbers: the normal format below.** For an even number, read `pipeline/host/HEX.md` first: it says when Hex is possible, what changes in steps 3-6, and the credit limits. If Hex can't be made for any reason, make the normal short for that day instead.
+
 ## 0. Preflight: look at what's working
 - Snapshot view counts: `gh api -X POST repos/bronsinb/hidden-mechanics/actions/workflows/publish.yml/dispatches -f ref=main -f 'inputs[mode]=stats'`, wait for the run, `git pull`, then read the newest entry in `pipeline/stats.json` (views, likes, and, once Bronsin re-authorizes with analytics access, average % viewed per short).
 - Baseline before the new format (Nov 30): viewers watched ~50% on average (~20-25 s of 45-50 s shorts); the two best shorts held 69-81%, the worst 31-39%. Goal for the new format: average viewed 70%+. Watch-time data lags YouTube by ~1-2 days.

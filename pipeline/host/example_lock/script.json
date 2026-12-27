@@ -1,0 +1,11 @@
+{
+  "voice": "hex",
+  "lines": [
+    {"id": "hook",  "text": "My key fits this lock. So why won't it turn?"},
+    {"id": "pins",  "text": "Let's look inside. Springs push five stacks of pins down into the core."},
+    {"id": "split", "text": "Every stack is cut in two. If any pin crosses this line, the core is stuck."},
+    {"id": "right", "text": "The right key lifts each stack until every cut lands exactly on the line. Now it turns!"},
+    {"id": "wrong", "text": "And my key? One bump is too tall, so one pin sticks up past the line."},
+    {"id": "loop",  "text": "That's why it fits, but it won't turn."}
+  ]
+}
