@@ -21,6 +21,11 @@ Hex is the channel's original cartoon host: amber hex-nut head, dark glass face 
   - End the notification with "Credits: used X, left Y."
 - **Test review:** when 5 Hex shorts have been public for at least 48 hours, compare them with the 5 normal shorts around them at the same age (views, % watched, subscribers gained). Put a 2-line result with a recommendation in that day's notification, once, and add `Hex test reported: <date>` at the bottom of this file. Keep alternating until Bronsin decides.
 
+## Where files go in Higgsfield (free)
+Project **Hidden Mechanics**: `project_id 6dc36ae1-694a-4549-b685-5a18f7901cbc`, workspace `ee217b36-4303-41fa-9d4e-4953d480e3f4`.
+- Before the first paid call, `create_folder` named `#NN topic` with `parent_folder_id 09643966-ecdc-4f04-a19e-f36180c1500a` ("2 Shorts"), and pass its `folder_id` on every generate call of that short. If the folder can't be made, pass the "2 Shorts" id instead; filing problems never stop a short.
+- "1 Hex character" (`49f9c916-079b-4a92-a7a6-d4c0d43bf3a9`) holds the approved references. Never delete, move or add to it without Bronsin's OK.
+
 ## 1. Script
 - `script.json` as usual (5-7 lines, 65-80 words) with `"voice": "hex"`. Written in Hex's first person: Hex has a small everyday problem with the object, goes inside to see why, and ends back where it started.
 - Line 1 = the problem as a question (under 4 s; the opener clip is only 4 s long at our speed). Last line leads back into it.
