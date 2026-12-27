@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook", "text": "The pipe under your sink has a weird bend. What's it blocking?"},
+    {"id": "gas",  "text": "Your drain leads to the sewer, and sewer gas can drift right back up."},
+    {"id": "seal", "text": "But each time you use the sink, some water stays stuck in that bend."},
+    {"id": "plug", "text": "Water gets through. Gas can't. It's a stopper made of water."},
+    {"id": "vent", "text": "A fast drain could suck that water out, so a pipe through your roof lets air in."},
+    {"id": "dry",  "text": "But leave a sink unused too long, and the water evaporates. Now it stinks."},
+    {"id": "loop", "text": "The fix? Just run the tap. That refills the weird bend under your sink."}
+  ]
+}

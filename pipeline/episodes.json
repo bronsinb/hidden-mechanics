@@ -982,5 +982,21 @@
   "youtube_id": "9YI8asW6qRA",
   "video_url": "https://youtube.com/shorts/9YI8asW6qRA",
   "uploaded_at": "2026-12-26T03:53:26Z"
+ },
+ {
+  "n": 53,
+  "slug": "sink_trap",
+  "title": "The Pipe Under Your Sink Has a Weird Bend. What's It Blocking? 🚰 #shorts",
+  "topic": "P-trap under the sink: water left in the bend seals out sewer gas; roof vent lets air in so the seal isn't siphoned; unused traps dry out by evaporation",
+  "category": "home plumbing",
+  "date": "2026-12-26",
+  "video": "videos/hidden_mechanics_53_sink_trap.mp4",
+  "publish_at": "2026-12-28T19:00:00-05:00",
+  "sources": [
+   "https://www.iccsafe.org/building-safety-journal/bsj-technical/an-overview-of-plumbing-trap-requirements-under-the-international-plumbing-code/",
+   "https://www.thisoldhouse.com/plumbing/how-a-trap-can-lose-water",
+   "https://www.oatey.com/faqs-blog-videos-case-studies/blog/what-p-trap-and-how-does-it-work"
+  ],
+  "status": "ready"
  }
 ]
