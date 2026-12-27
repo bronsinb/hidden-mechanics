@@ -11,6 +11,14 @@ Hex is the channel's original cartoon host: amber hex-nut head, dark glass face 
   4. The `hex_credits` in `episodes.json` for the last 30 days add up to 180 or less.
 - **If anything in the Hex steps fails and one retry doesn't fix it, make the normal short instead.** A day is never missed because of Hex. Say in the notification: "(normal format: <short reason>)".
 - **Credits:** normally about 8-9 per short, hard limit **15 per short**, redos included. Check each price with the free estimate tools first. Always pass `use_unlim: false`. Never buy credits, change the plan or use the free-generation allowances.
+- **Don't waste credits (Bronsin's rule; his approval prompts are off, so these rules are the only brake):**
+  - Only three paid calls are allowed: one narration (`elevenlabs_v4`), one opener picture, one opener clip (`muse_video_2_0`, 5 s), each with `count: 1`. No other paid Higgsfield tool or model, no variants, no upscaling, no tests.
+  - Before spending anything: topic, facts and script are final, setup.sh worked, the clip download site is reachable, `git push` access works, and the balance is written down.
+  - Spend in this order and check each result before the next: narration, picture, clip. Never start the clip with a flawed picture.
+  - At most **one redo in total per short**, only for something a viewer would notice, and only if it stays within 15 credits. If the price estimate is over 4 (narration), 2 (picture) or 6 (clip), stop and make the normal short.
+  - After a timeout or error, check whether the job exists before sending it again. Never pay twice for the same thing.
+  - If Hex is abandoned halfway, reuse the narration or picture for the next Hex short on that topic when possible.
+  - End the notification with "Credits: used X, left Y."
 - **Test review:** when 5 Hex shorts have been public for at least 48 hours, compare them with the 5 normal shorts around them at the same age (views, % watched, subscribers gained). Put a 2-line result with a recommendation in that day's notification, once, and add `Hex test reported: <date>` at the bottom of this file. Keep alternating until Bronsin decides.
 
 ## 1. Script
