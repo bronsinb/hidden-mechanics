@@ -2,6 +2,11 @@
 
 Hex is the channel's original cartoon host: amber hex-nut head, dark glass face with two cyan oval eyes and **no mouth**, brass spring antenna, teal egg body with a speaker grille, brown tool belt. Bronsin approved the look, the mix and the voice (Miles) on Dec 26, 2026. Everything else (facts, topic choice, layout, captions, publishing) follows `PIPELINE.md`; this file only covers what is different.
 
+**The strange-first rules at the top of `PIPELINE.md` apply to every Hex short.** What they mean here:
+- **The opener picture is the first frame, so it must already show the strange thing happening to Hex**: gas creeping out of the drain at Hex, the cart wheel locked and Hex toppling over it. Not Hex standing next to a normal-looking object. Decide this before writing the picture prompt.
+- **Do the sound-off test on the picture before paying for the clip.** If it fails, first try to fix it for free (our own drawing on top, the crop). A paid picture redo is the short's one allowed redo and stays within 15 credits. If it still fails, make the normal short.
+- The strangeness must be true for the object. Hex can be clumsy; the mechanism can't be wrong.
+
 ## When to make one
 - **Every second short: even episode numbers are Hex, odd numbers are the normal format.** That gives a fair side-by-side test at half the cost.
 - Go ahead only if ALL are true, otherwise make the normal short:
@@ -27,28 +32,28 @@ Project **Hidden Mechanics**: `project_id 6dc36ae1-694a-4549-b685-5a18f7901cbc`,
 - "1 Hex character" (`49f9c916-079b-4a92-a7a6-d4c0d43bf3a9`) holds the approved references. Never delete, move or add to it without Bronsin's OK.
 
 ## 1. Script
-- `script.json` as usual (5-7 lines, 65-80 words) with `"voice": "hex"`. Written in Hex's first person: Hex has a small everyday problem with the object, goes inside to see why, and ends back where it started.
-- Line 1 = the problem as a question (under 4 s; the opener clip is only 4 s long at our speed). Last line leads back into it.
+- `script.json` as usual (4-7 lines, at most 80 words, only what the story needs) with `"voice": "hex"`. Written in Hex's first person: Hex has a small everyday problem with the object, goes inside to see why, and ends back where it started.
+- Line 1 = the strange thing that is happening, as a contradiction or question (under 4 s; the opener clip is only 4 s long at our speed). Last line leads back into it.
 - Hex may be wrong or clumsy, but every explanation it gives is fact-checked. Hex never claims real personal experience as evidence, and never gives health, legal, financial or political advice.
 
 ## 2. Voice (about 2 credits)
 - `generate_audio`, model `elevenlabs_v4`, one `dialogue` turn: `voice_type: preset`, `voice_id: e18664a7-ee4f-5273-acf8-533eb24cd366` (Miles).
 - The text is the script lines joined in order, word for word, plus 3-5 emotion tags in square brackets such as `[puzzled] [curious] [excited] [sheepish]`. Tags are not spoken. No `[laughs]` or `[sighs]`: they upset the word timing.
-- Save as `EP/narration.mp3`, then `python3 -m hm.hexvoice EP` writes `voice.wav` + `timeline.json` (24-30 s). Look at the printed line times: a line under 0.8 s or over 8 s means the match failed.
+- Save as `EP/narration.mp3`, then `python3 -m hm.hexvoice EP` writes `voice.wav` + `timeline.json` (about 18-30 s). Look at the printed line times: a line under 0.8 s or over 8 s means the match failed.
 
 ## 3. Opener picture (1 credit)
 - `generate_image`, `model: auto`, `use_case: characters`, `aspect_ratio: 9:16`, reference (`image_references`) = job `4d6eebe4-2fb3-4a47-a025-a9818093684b` (Hex at the door).
-- Prompt pattern: "The exact same robot character as in the reference (amber hexagonal nut head, dark round glass face with two glowing cyan oval eyes and no mouth, brass spring antenna, teal egg body with speaker grille, grey arms, brown tool belt). New scene: <Hex dealing with the object, full body in the lower two thirds>. The object is large, simple and correct: <what must be true>. Dark navy surroundings, soft blue rim light, empty dark area in the top third. No text, no letters, no logos, no brands, no other characters."
-- Look at it. Check that Hex matches, there is exactly one of the object, and it is built correctly. One redo at most.
+- Prompt pattern: "The exact same robot character as in the reference (amber hexagonal nut head, dark round glass face with two glowing cyan oval eyes and no mouth, brass spring antenna, teal egg body with speaker grille, grey arms, brown tool belt). New scene: <the strangest moment, already happening: Hex caught in the middle of it, full body in the lower two thirds>. The object is large, simple and correct: <what must be true>. Dark navy surroundings, soft blue rim light, empty dark area in the top third. No text, no letters, no logos, no brands, no other characters."
+- Look at it. Check that Hex matches, there is exactly one of the object, it is built correctly, and it passes the sound-off test. One redo at most.
 - Generic objects only: no brand designs, logos or known characters.
 
 ## 4. Opener clip (5 credits)
 - `generate_video`, `model: muse_video_2_0`, `mode: generate`, `duration: 5`, `aspect_ratio: 9:16`, `image_references` = the picture's job id.
-- Prompt pattern: "Animate exactly this picture ... The video opens on this exact composition and the camera is completely locked. 0 to 2.5 seconds: <Hex tries, it doesn't work>. 2.5 to 5 seconds: turns its head to the camera, blinks, tilts its head and shrugs, confused. <What must stay true.> No mouth at any time. Polished 3D cartoon animation, smooth weighty movement. The dark top third stays empty. No text, no new objects, no other characters. No speech."
+- Prompt pattern: "Animate exactly this picture ... The video opens on this exact composition and the camera is completely locked. 0 to 2.5 seconds: <the strange thing keeps happening and Hex reacts; movement starts at once>. 2.5 to 5 seconds: turns its head to the camera, blinks, tilts its head and shrugs, confused. <What must stay true.> No mouth at any time. Polished 3D cartoon animation, smooth weighty movement. The dark top third stays empty. No text, no new objects, no other characters. No speech."
 - Download as `EP/opener.mp4`. Make a contact sheet (2 frames per second) and look: object stays correct, no extra limbs, no mouth. One redo at most, and only for something a viewer would notice.
 
 ## 5. Scenes
-- Copy the structure of `pipeline/host/example_lock/scenes.py`:
+- Copy the structure of `pipeline/host/example_lock/scenes.py` (its opening is older than the strange-first rules: copy the code, not how calm it starts):
   - `host.load(folder)` at the top.
   - `host.frame_story(c, t, inside, outside, focus, line1, line2)` draws the opener, the zoom into the object, the titles and the loop back. `focus` = where the object is in the opener at 1080x1920.
   - `host.reactions(c, t, beats, a)` puts Hex in the corner. Moods: `curious`, `stuck`, `happy`, `oops`. Pick the mood that fits each beat. Reaction clips are reused for free.
