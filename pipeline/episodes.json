@@ -1001,5 +1001,25 @@
   "youtube_id": "M2qzd0SPzA4",
   "video_url": "https://youtube.com/shorts/M2qzd0SPzA4",
   "uploaded_at": "2026-12-27T03:53:59Z"
+ },
+ {
+  "n": 54,
+  "slug": "freezer_door",
+  "title": "My Freezer Isn't Locked. So Why Won't It Open? 🧊 #shorts",
+  "topic": "Why a freezer door won't reopen right after closing: warm room air slips in, chills, its pressure drops, and room air pins the door until air leaks back past the seal",
+  "category": "home appliances & air pressure",
+  "date": "2026-12-27",
+  "video": "videos/hidden_mechanics_54_freezer_door.mp4",
+  "publish_at": "2026-12-29T19:00:00-05:00",
+  "sources": [
+   "https://producthelp.whirlpool.com/Refrigeration/Freezers/Upright_Freezer/Door_Concerns/Door_Hard_to_Open_-_Freezer",
+   "https://support.electrolux.co.uk/support-articles/article/my-freezers-door-is-difficult-to-open",
+   "https://desy.de/school/school_lab/zeuthen_site/vacuum_lab/vacuum_information/applications/the_freezer/index_eng.html",
+   "https://rosetta.to/u/scishow/why-is-the-freezer-harder-to-open-the-second-time"
+  ],
+  "format": "hex",
+  "hex_credits": 9.07,
+  "opening": "Hex hangs in mid-air off a closed freezer's handle, pulling, and the door won't budge",
+  "status": "ready"
  }
 ]

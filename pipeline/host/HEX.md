@@ -73,3 +73,4 @@ Project **Hidden Mechanics**: `project_id 6dc36ae1-694a-4549-b685-5a18f7901cbc`,
 | Extra parts on the object (a second keyhole) | Say "exactly ONE ..." and describe the object fully |
 | Antenna glitches when Hex is startled | Trim around it; don't use react.mp4 3.3-4.9 s |
 | Text-only prompts get mechanisms wrong | Mechanism is always our own animation |
+| Picture gives Hex a frown, pupils or eyebrows when the prompt asks for "worried" eyes | Never ask for a facial emotion; say "only two plain solid cyan ovals, no eyebrows, no mouth". Retouched files cannot be uploaded from the cloud session (upload host blocked), so a fix costs the one redo |

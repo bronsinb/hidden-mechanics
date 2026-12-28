@@ -1,0 +1,11 @@
+{
+  "voice": "hex",
+  "lines": [
+    {"id": "hook", "text": "My freezer isn't locked. So why won't it open?"},
+    {"id": "warm", "text": "I opened it a second ago, and warm room air slipped in."},
+    {"id": "cool", "text": "Door shut, that air chills fast. And colder air pushes less."},
+    {"id": "push", "text": "But the room outside still pushes at full strength. So it pins the door shut!"},
+    {"id": "wait", "text": "The fix? Stop pulling. Give it about a minute, and air leaks back in past the seal."},
+    {"id": "loop", "text": "No lock. Just air, holding my freezer shut."}
+  ]
+}
