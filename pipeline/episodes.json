@@ -1024,5 +1024,28 @@
   "youtube_id": "MTSpSOoPCmE",
   "video_url": "https://youtube.com/shorts/MTSpSOoPCmE",
   "uploaded_at": "2026-12-28T04:01:55Z"
+ },
+ {
+  "n": 55,
+  "slug": "champagne_cork",
+  "title": "This Champagne Cork Won't Fit Back In. So How Did It Get In? 🍾 #shorts",
+  "topic": "Why a champagne cork won't go back in: a straight 31 mm cylinder is squeezed into an ~18 mm neck, only halfway; the outside half becomes the mushroom top; wire cage vs gas pressure; the squeezed half springs open",
+  "category": "drinks & celebrations",
+  "date": "2026-12-28",
+  "video": "videos/hidden_mechanics_55_champagne_cork.mp4",
+  "publish_at": "2026-12-30T18:00:00-05:00",
+  "sources": [
+   "https://maisons-champagne.com/en/appellation/stages-in-winemaking/preparation-for-shipment-many-years-later/article/corking-and-muselage",
+   "https://www.enviedechamp.com/en/blog/28-why-is-the-champagne-cork-shaped-like-a-mushroom",
+   "https://www.guildsomm.com/public_content/features/articles/b/tom_stevenson/posts/champagne-corks",
+   "https://www.scienceabc.com/eyeopeners/how-do-they-put-cork-on-a-champagne-wine-bottle.html",
+   "https://www.mentalfloss.com/article/83614/why-do-champagne-corks-expand-after-bottle-opened",
+   "https://hypertextbook.com/facts/2003/PeterHui.shtml",
+   "https://arboretum.harvard.edu/arnoldia-stories/cork-structure-properties-applications/",
+   "https://en.wikipedia.org/wiki/Muselet"
+  ],
+  "format": "normal",
+  "opening": "A hand shoves a popped champagne cork at a bottle neck far too narrow for it",
+  "status": "ready"
  }
 ]

@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook", "text": "This champagne cork won't fit back in. So how did it ever get in?"},
+    {"id": "start", "text": "It wasn't a mushroom yet. Just a straight cylinder, way wider than the neck."},
+    {"id": "squeeze", "text": "But cork is mostly air, so a machine squeezes it thin and punches it halfway in."},
+    {"id": "cage", "text": "The half left outside becomes the mushroom top, held down by a wire cage."},
+    {"id": "push", "text": "That's because the gas inside pushes with two to three times the pressure of a car tire."},
+    {"id": "pop", "text": "Pop! The squeezed half springs open, wider than the hole it came from."},
+    {"id": "loop", "text": "And you don't have that machine. So the cork won't fit back in."}
+  ]
+}
