@@ -1068,6 +1068,9 @@
   "format": "hex",
   "hex_credits": 8.07,
   "opening": "A shower curtain billows into the tub and wraps itself around Hex",
-  "status": "ready"
+  "status": "scheduled",
+  "youtube_id": "2NrFAMD5d3A",
+  "video_url": "https://youtube.com/shorts/2NrFAMD5d3A",
+  "uploaded_at": "2026-12-30T04:02:41Z"
  }
 ]
