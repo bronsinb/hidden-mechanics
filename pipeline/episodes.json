@@ -1050,5 +1050,24 @@
   "youtube_id": "cVn8J-RyG1Q",
   "video_url": "https://youtube.com/shorts/cVn8J-RyG1Q",
   "uploaded_at": "2026-12-29T03:56:25Z"
+ },
+ {
+  "n": 56,
+  "slug": "shower_curtain",
+  "title": "There's No Wind in My Shower. So Why Is the Curtain Attacking Me? 🚿 #shorts",
+  "topic": "Why a shower curtain billows inward: spray drags air, which curls into a sideways vortex with a low-pressure core (Schmidt simulation), room air pushes the light curtain in; cold showers do it too; weighted hem helps",
+  "category": "bathroom",
+  "date": "2026-12-29",
+  "video": "videos/hidden_mechanics_56_shower_curtain.mp4",
+  "publish_at": "2026-12-31T18:00:00-05:00",
+  "sources": [
+   "https://www.scientificamerican.com/article/why-does-the-shower-curta/",
+   "https://www.popsci.com/why-do-shower-curtains-billow-inward-0/",
+   "https://www.mentalfloss.com/article/27687/why-does-shower-curtain-always-try-get-me"
+  ],
+  "format": "hex",
+  "hex_credits": 8.07,
+  "opening": "A shower curtain billows into the tub and wraps itself around Hex",
+  "status": "ready"
  }
 ]

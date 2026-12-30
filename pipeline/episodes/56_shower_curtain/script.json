@@ -1,0 +1,11 @@
+{
+  "voice": "hex",
+  "lines": [
+    {"id": "hook", "text": "There's no wind in my shower. So why is the curtain attacking me?"},
+    {"id": "heat", "text": "I blamed hot air rising. But cold showers do it too!"},
+    {"id": "drag", "text": "The main suspect is the spray. Falling drops drag air along with them."},
+    {"id": "spin", "text": "In a computer model, that air curled into a sideways whirlwind, with low pressure in the middle."},
+    {"id": "push", "text": "So the room air shoves the curtain in. Weights in the hem help."},
+    {"id": "loop", "text": "No wind. Just a tiny storm, hiding in my shower."}
+  ]
+}
