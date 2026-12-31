@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "lines": [
+    {"id": "hook", "text": "This ketchup bottle is open and upside down. So why is nothing falling out?"},
+    {"id": "solid", "text": "Because ketchup sitting still isn't really a liquid. It acts like a solid."},
+    {"id": "net", "text": "It's packed with crushed tomato bits, all touching, locked into one big net."},
+    {"id": "push", "text": "Gravity alone often can't break that net. But a good whack can."},
+    {"id": "thin", "text": "Then it gets up to a thousand times thinner, and everything comes out at once."},
+    {"id": "loop", "text": "Stop pushing, and it holds still again. Even open and upside down."}
+  ]
+}

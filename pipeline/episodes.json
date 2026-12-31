@@ -1072,5 +1072,25 @@
   "youtube_id": "2NrFAMD5d3A",
   "video_url": "https://youtube.com/shorts/2NrFAMD5d3A",
   "uploaded_at": "2026-12-30T04:02:41Z"
+ },
+ {
+  "n": 57,
+  "slug": "ketchup_bottle",
+  "title": "Your Ketchup Is Open and Upside Down. So Why Won't It Fall Out? 🍟 #shorts",
+  "topic": "Why ketchup stays in an open upside-down bottle: touching tomato solids form a network with a yield stress; a whack breaks it, it gets up to ~1,000x thinner and gushes; it holds again when the push stops",
+  "category": "food & condiments",
+  "date": "2026-12-30",
+  "video": "videos/hidden_mechanics_57_ketchup_bottle.mp4",
+  "publish_at": "2027-01-01T15:00:00-05:00",
+  "sources": [
+   "https://www.futurity.org/ketchup-physics-rheology-1321922-2/",
+   "https://pursuit.unimelb.edu.au/articles/getting-tomato-sauce-out-of-the-bottle-minus-the-mess",
+   "https://www.npr.org/sections/thesalt/2014/04/29/306911004/whats-the-secret-to-pouring-ketchup-know-your-physics",
+   "https://analyzing-testing.netzsch.com/en/application-literature/from-the-bottle-to-the-plate-flow-process-of-ketchup",
+   "https://www.livescience.com/57530-physics-of-getting-ketchup-out-of-bottle.html"
+  ],
+  "format": "normal",
+  "opening": "Two open bottles held upside down: water pours out, the ketchup doesn't move",
+  "status": "ready"
  }
 ]
