@@ -24,7 +24,7 @@ Hex is the channel's original cartoon host: amber hex-nut head, dark glass face 
   - After a timeout or error, check whether the job exists before sending it again. Never pay twice for the same thing.
   - If Hex is abandoned halfway, reuse the narration or picture for the next Hex short on that topic when possible.
   - End the notification with "Credits: used X, left Y."
-- **Test review:** when 5 Hex shorts have been public for at least 48 hours, compare them with the 5 normal shorts around them at the same age (views, % watched, subscribers gained). Put a 2-line result with a recommendation in that day's notification, once, and add `Hex test reported: <date>` at the bottom of this file. Keep alternating until Bronsin decides.
+- **Test review:** when 5 Hex shorts have been public for at least 48 hours, compare them with the 5 normal shorts around them at the same age (views, % watched, subscribers gained). Put a 2-line result with a recommendation in that day's notification, once, and add `Hex test reported: <date>` at the bottom of this file. **The test ends with #62: that is the last Hex short until Bronsin decides (he said so Jan 1, 2027). From #63 on, every number is the normal format, even ones included, unless this line is changed.**
 
 ## Where files go in Higgsfield (free)
 Project **Hidden Mechanics**: `project_id 6dc36ae1-694a-4549-b685-5a18f7901cbc`, workspace `ee217b36-4303-41fa-9d4e-4953d480e3f4`.

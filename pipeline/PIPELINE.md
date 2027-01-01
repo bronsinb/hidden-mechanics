@@ -14,7 +14,7 @@ Uploading is done by GitHub Actions (`.github/workflows/publish.yml` -> `pipelin
 Bronsin's Chrome (Claude in Chrome, signed into the channel) is only a **fallback** uploader and for channel-page edits.
 
 ## Two formats since Dec 27, 2026
-**Even episode numbers: Hex, the robot host. Odd numbers: the normal format below.** For an even number, read `pipeline/host/HEX.md` first: it says when Hex is possible, what changes in steps 3-6, and the credit limits. If Hex can't be made for any reason, make the normal short for that day instead.
+**Up to #62: even episode numbers are Hex, the robot host; odd numbers are the normal format below. From #63 on: always the normal format, until Bronsin decides about Hex (Jan 1, 2027).** For an even number, read `pipeline/host/HEX.md` first: it says when Hex is possible, what changes in steps 3-6, and the credit limits. If Hex can't be made for any reason, make the normal short for that day instead.
 
 ## Strange-first rules (approved by Bronsin Dec 27, 2026; BOTH formats, from episode 54)
 Why: most of our good shorts stall at 1,000-1,300 views. YouTube shows a new short to a small group first; if they swipe away, it stops there. So the first second and the idea decide. (From a creator's study of 3,098 shorts on 47 channels, youtube.com/watch?v=mq-lTGn-ykM: a good bet, not proof. It found time, day and frequency barely matter.) **If an older rule in this file or HEX.md conflicts with these, these win. Fact-checking, credit limits, the daily schedule and the Hex/normal alternation always stay as they are.**
