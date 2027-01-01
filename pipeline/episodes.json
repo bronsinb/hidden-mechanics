@@ -1116,6 +1116,9 @@
   "format": "hex",
   "hex_credits": 9.3,
   "opening": "A tilted washing machine hops across the floor by itself while Hex tries to hold it",
-  "status": "ready"
+  "status": "scheduled",
+  "youtube_id": "_f6n8n3oaYU",
+  "video_url": "https://youtube.com/shorts/_f6n8n3oaYU",
+  "uploaded_at": "2027-01-01T03:57:22Z"
  }
 ]
