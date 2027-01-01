@@ -13,8 +13,9 @@ Home of everything: GitHub repo **bronsinb/hidden-mechanics** (public). Attach i
 Uploading is done by GitHub Actions (`.github/workflows/publish.yml` -> `pipeline/publish.py`) with the official YouTube Data API. It needs no Mac and no browser. Secrets YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN are set in the repo (Bronsin set them; never ask for or print them).
 Bronsin's Chrome (Claude in Chrome, signed into the channel) is only a **fallback** uploader and for channel-page edits.
 
-## Two formats since Dec 27, 2026
-**Up to #62: even episode numbers are Hex, the robot host; odd numbers are the normal format below. From #63 on: always the normal format, until Bronsin decides about Hex (Jan 1, 2027).** For an even number, read `pipeline/host/HEX.md` first: it says when Hex is possible, what changes in steps 3-6, and the credit limits. If Hex can't be made for any reason, make the normal short for that day instead.
+## Formats (since Jan 1, 2027)
+- **Regular shorts = cartoon style, Grady's voice, quiet natural sound. Read `pipeline/cartoon/CARTOON.md` first.** Where steps 3-5 below say something else about voice, look or sound, CARTOON.md wins. Used for #59, #61 and every number from #63 on.
+- **Hex test shorts: only #60 and #62.** Read `pipeline/host/HEX.md`. If Hex can't be made, make a regular cartoon short that day. After #62 no more Hex until Bronsin decides; the test result is reported as HEX.md says.
 
 ## Strange-first rules (approved by Bronsin Dec 27, 2026; BOTH formats, from episode 54)
 Why: most of our good shorts stall at 1,000-1,300 views. YouTube shows a new short to a small group first; if they swipe away, it stops there. So the first second and the idea decide. (From a creator's study of 3,098 shorts on 47 channels, youtube.com/watch?v=mq-lTGn-ykM: a good bet, not proof. It found time, day and frequency barely matter.) **If an older rule in this file or HEX.md conflicts with these, these win. Fact-checking, credit limits, the daily schedule and the Hex/normal alternation always stay as they are.**
@@ -25,11 +26,12 @@ Why: most of our good shorts stall at 1,000-1,300 views. YouTube shows a new sho
    - Hook wording: prefer a contradiction ("Your zipper has no glue. So what holds it shut?"). All 12 of these in #28-47 got 536+ views; plain "why does..." questions ranged from 12 to 1,298.
 4. **Only as long as the story needs.** After the script is done, delete each line in turn; if the story still works without it, leave it out. Under 25 s is fine. Never cut a line that keeps a fact correct or safe.
 5. **Follow a winner.** When a short passes **2,500 views**, the next five shorts use its recipe (same kind of object, surprise, hook wording and first frame) with a new topic each. This overrides category rotation; never repeat the topic itself. Hex and normal keep alternating. Write it in the log below and say so in that day's notification.
-6. **Review after ten shorts (#54-#63).** Once #63 has been public for 48 hours (about Jan 10, 2027), put in that day's notification, once: how many passed 2,500, average views and % watched against #41-50. If none passed 2,500, recommend one bigger change of idea. **Don't make that change without Bronsin's OK.**
+6. **Review after ten shorts (#54-#63).** Once #63 has been public for 48 hours (about Jan 10, 2027), put in that day's notification, once: how many passed 2,500, average views and % watched against #41-50. Compare the two looks as well: old regular (#55, #57) and cartoon (#59, #61, #63). If none passed 2,500, recommend one bigger change of idea. **Don't make that change without Bronsin's OK.**
 
 Each `episodes.json` entry gets `"opening"`: a few words on what is strange in frame 0.
 **Log** (add a line when rule 5 or 6 happens):
 - Dec 27, 2026: rules start with #54. Best short so far: #35, 1,367 views.
+- Jan 1, 2027: #55 (old look, strange opening) reached 1,417 views in two days, the best so far. New cartoon look starts with #59.
 
 ## 0. Preflight: look at what's working
 - Snapshot view counts: `gh api -X POST repos/bronsinb/hidden-mechanics/actions/workflows/publish.yml/dispatches -f ref=main -f 'inputs[mode]=stats'`, wait for the run, `git pull`, then read the newest entry in `pipeline/stats.json` (views, likes, and, once Bronsin re-authorizes with analytics access, average % viewed per short).
@@ -54,20 +56,21 @@ Each `episodes.json` entry gets `"opening"`: a few words on what is strange in f
 - **4-7 lines, at most 85 words, at most 35 s when voiced; as short as the story allows (strange-first rule 4).** Line ids are short slugs; the first line is the hook. **No `cta` line** (no "follow" outro: it is dead air people swipe away from).
 - Hook: the very first words are the question or the surprising claim (under ~2 s, no throat-clearing like "Ever wonder..."). One idea per line. Plain words. Cut every sentence that doesn't move toward the payoff.
 - End on the twist, and write the last line so it leads naturally back into the hook (e.g. ends on "...and that's exactly why" / repeats the hook's key noun), so the loop feels seamless and replays count.
-- Voice settings: `{"voice": "am_michael", "speed": 1.15}`.
+- Voice: see `cartoon/CARTOON.md` (Grady; the free voice at speed 1.0 only as the fallback).
 - `python3 -m hm.studio voice EP` -> writes voice.wav + timeline.json (word timings). Read the timeline to place animation beats on words.
 
 ## 4. Animation (`episodes/NN_slug/scenes.py`)
-- `from hm.core import *` and `from hm.props import *`. Define `draw(c, t)` (cairo context, seconds) and `SFX()`.
+- **Look and sound: `cartoon/CARTOON.md`.** The notes below are the technical basics; their old navy, flat, boxed style and the old sound cues are no longer used.
+- `from hm.core import *` and `from hm.cartoon import *`. Define `draw(c, t)` (cairo context, seconds) and `SFX()`.
 - The engine draws the background and the captions; scenes draw everything else. (`cta_amount(t)` is 0 when there is no `cta` line; keep multiplying by `1 - cta_amount(t)` so old episodes still render.)
 - **Frame 0 must already show the strangest moment, mid-action (strange-first rule 1), and the hook title at full opacity**: no fade-in or pop-in at t=0 (the first frame is the thumbnail in the feed and decides the swipe). Animate *within* the scene from there.
 - Keep it busy: something new appears or moves at least every ~1.5 s. The last ~0.5 s should look close to the first frame so the loop is smooth.
 - Timing helpers: `S(id)`/`E(id)` line start/end, `wt(id, "word", nth=0, end=False)` the moment a word is spoken. Easing: `pr(t, start, dur)` progress 0..1, `ease`, `eout`, `eio`, `back` (pop-in). Drawing: `rr` rounded rect, `fill`, `text`, `pill`, `glow`, `check`, `cross`, `lock_icon`, `safe_scale` (use instead of c.scale). Colors: CYAN, AMBER, GREEN, RED, PURPLE, WHITE, MUTED, YEL.
 - Helpers: `hook_title(c, t, "LINE ONE", "LINE TWO", S(second_line_id))`, `scene_label(c, t, line_id, "LABEL", color)` for the top pill of each beat.
 - Layout (1080x1920): title/labels y 200-345, main stage y 420-1300, captions at y 1470 (keep 1380-1560 clear).
-- Style: dark navy background, flat shapes with soft glows, one clear visual per line, things pop in exactly on the word that names them, labels as outlined pills, red = danger/problem, green = fix/success, amber = energy/data, cyan = signals/neutral. Every line must have something moving. Props in `hm/props.py` (top-view car, key fob, house, radio bubbles...) can be reused; add new reusable props to props.py when they're generic.
+- Every line must have something moving, and things appear exactly on the word that names them. Red = danger/problem, green = fix/success. Put reusable new props in `hm/cartoon.py`.
 - Gotcha: when drawing a dashed polyline as separate segments, set the dash offset per segment from the cumulative length, or the dashes disappear.
-- `SFX()` returns `[(seconds, cue)]`, cue names from `hm.mix.CUES`: pop, blip, ping, wake, ok, success, rumble, warn, low, tick, rise, resolve. Whooshes between lines and the outro chime are automatic.
+- `SFX()`: natural noises only, see `cartoon/CARTOON.md` step 4. The old cues in `hm.mix` (pop, blip, ok, success...) are the dings Bronsin rejected: only Hex shorts still use that file.
 
 ## 5. Check, then render once
 - `python3 -m hm.studio stills EP 0 t1 t2 ...` at ~10 moments: **always include t=0** (must pass the sound-off test, strange-first rule 2, before you render) and the busiest moment of every line. Look at `EP/frames/sheet*.jpg` with Read. Fix overlaps, text outside the frame, empty stretches, anything unreadable. Re-check only what changed.

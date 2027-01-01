@@ -14,7 +14,7 @@ Hex is the channel's original cartoon host: amber hex-nut head, dark glass face 
   2. `curl` can download from `d8j0ntlcm91z4.cloudfront.net` (try the react clip URL in `hm/host.py`).
   3. Higgsfield balance is at least 150 credits.
   4. The `hex_credits` in `episodes.json` for the last 30 days add up to 180 or less.
-- **If anything in the Hex steps fails and one retry doesn't fix it, make the normal short instead.** A day is never missed because of Hex. Say in the notification: "(normal format: <short reason>)".
+- **If anything in the Hex steps fails and one retry doesn't fix it, make the regular cartoon short instead (`../cartoon/CARTOON.md`).** A day is never missed because of Hex. Say in the notification: "(normal format: <short reason>)".
 - **Credits:** normally about 8-9 per short, hard limit **15 per short**, redos included. Check each price with the free estimate tools first. Always pass `use_unlim: false`. Never buy credits, change the plan or use the free-generation allowances.
 - **Don't waste credits (Bronsin's rule; his approval prompts are off, so these rules are the only brake):**
   - Only three paid calls are allowed: one narration (`elevenlabs_v4`), one opener picture, one opener clip (`muse_video_2_0`, 5 s), each with `count: 1`. No other paid Higgsfield tool or model, no variants, no upscaling, no tests.

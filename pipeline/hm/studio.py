@@ -9,7 +9,7 @@
 EP_DIR holds script.json and scenes.py. scenes.py defines draw(c, t) and may define
 SFX(): a list of (seconds, cue_name) using names from hm.mix.CUES.
 """
-import sys, os, math, subprocess, importlib.util, json
+import sys, os, re, math, subprocess, importlib.util, json
 import cairo
 from . import core
 
@@ -77,8 +77,13 @@ def video(ep):
     if any(p.wait() != 0 for p in procs): sys.exit("render failed")
     with open(f"{ep}/parts/list.txt", "w") as fh:
         for i in range(PROCS): fh.write(f"file 'p{i}.mp4'\n")
-    from . import mix
-    mix.make(ep, mod.SFX() if hasattr(mod, "SFX") else [])
+    cues = mod.SFX() if hasattr(mod, "SFX") else []
+    if json.load(open(f"{ep}/script.json")).get("style") == "cartoon":
+        from . import sound
+        n = re.match(r"(\d+)", os.path.basename(os.path.abspath(ep))); sound.make(ep, cues, int(n.group(1)) if n else 55)
+    else:
+        from . import mix
+        mix.make(ep, cues)
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{ep}/parts/list.txt",
                     "-i", f"{ep}/mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
                     "-shortest", "-movflags", "+faststart", f"{ep}/final.mp4"], check=True)
@@ -110,8 +115,12 @@ def thumb(ep, t):
 if __name__ == "__main__":
     cmd, ep = sys.argv[1], sys.argv[2].rstrip("/")
     if cmd == "voice":
-        from . import voice
-        voice.make(ep)
+        if os.path.exists(f"{ep}/narration.mp3") and json.load(open(f"{ep}/script.json"))["voice"] == "grady":
+            from . import calmvoice
+            calmvoice.make(ep)
+        else:
+            from . import voice
+            voice.make(ep)
     elif cmd == "stills": stills(ep, sys.argv[3:])
     elif cmd == "video": video(ep)
     elif cmd == "thumb": thumb(ep, sys.argv[3])
