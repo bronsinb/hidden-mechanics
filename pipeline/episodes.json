@@ -1095,5 +1095,27 @@
   "youtube_id": "4dH8-mYd87I",
   "video_url": "https://youtube.com/shorts/4dH8-mYd87I",
   "uploaded_at": "2026-12-31T03:55:19Z"
+ },
+ {
+  "n": 58,
+  "slug": "walking_washer",
+  "title": "Nobody's Pushing My Washer. So Why Is It Walking Away? 🧺 #shorts",
+  "topic": "Why a washing machine walks: bunched-up wet towels make an off-center load that pulls the machine around every spin until the feet slip; springs and a concrete counterweight fight it; spread the load out",
+  "category": "laundry & appliances",
+  "date": "2026-12-31",
+  "video": "videos/hidden_mechanics_58_walking_washer.mp4",
+  "publish_at": "2027-01-02T18:00:00-05:00",
+  "sources": [
+   "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Noise_and_Vibration/Vibration/Vibration%2C_Walking_or_Off_Balance_-_Front_Load_Washer",
+   "https://www.slashgear.com/2189190/whirlpool-washer-walking-across-floor-reasons-explained/",
+   "https://blog.waikato.ac.nz/physicsstop/?p=215",
+   "https://newatlas.com/plastic-counterweight-washing-machine-concrete/50769",
+   "https://products.geappliances.com/appliance/gea-support-search-content?contentId=22752",
+   "https://home.howstuffworks.com/washer2.htm"
+  ],
+  "format": "hex",
+  "hex_credits": 9.3,
+  "opening": "A tilted washing machine hops across the floor by itself while Hex tries to hold it",
+  "status": "ready"
  }
 ]

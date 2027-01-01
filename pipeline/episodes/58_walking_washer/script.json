@@ -1,0 +1,11 @@
+{
+  "voice": "hex",
+  "lines": [
+    {"id": "hook", "text": "Nobody's pushing my washer. So why is it walking away?"},
+    {"id": "clump", "text": "Look inside! My wet towels bunched up on one side."},
+    {"id": "spin", "text": "With every spin, that heavy lump yanks the whole machine around. Yank hard enough, and the feet slip."},
+    {"id": "block", "text": "Many washers fight back with springs, and a hidden block of concrete. Yes, real concrete!"},
+    {"id": "fix", "text": "But a big lump can still win. So stop it, and spread the towels out."},
+    {"id": "loop", "text": "No ghost. Just one soggy lump, taking my washer for a walk."}
+  ]
+}

@@ -74,3 +74,5 @@ Project **Hidden Mechanics**: `project_id 6dc36ae1-694a-4549-b685-5a18f7901cbc`,
 | Antenna glitches when Hex is startled | Trim around it; don't use react.mp4 3.3-4.9 s |
 | Text-only prompts get mechanisms wrong | Mechanism is always our own animation |
 | Picture gives Hex a frown, pupils or eyebrows when the prompt asks for "worried" eyes | Never ask for a facial emotion; say "only two plain solid cyan ovals, no eyebrows, no mouth". Retouched files cannot be uploaded from the cloud session (upload host blocked), so a fix costs the one redo |
+| "Dragged behind" the object looks like Hex is pushing it (#58) | Let the clip fix it: Hex lets go, steps back with empty hands, and the object keeps moving |
+| Object described as "walking" or "hopping" gets robot legs (#58) | Put Hex's whole body in plain view and say the object has only its own short feet |
