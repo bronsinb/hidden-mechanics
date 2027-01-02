@@ -1,0 +1,13 @@
+{
+  "voice": "grady",
+  "style": "cartoon",
+  "lines": [
+    {"id": "hook", "text": "This escalator is eating a rubber boot. So why doesn't it eat yours?"},
+    {"id": "gap", "text": "The steps move, the wall doesn't, and there's a tiny gap between them."},
+    {"id": "grip", "text": "Soft rubber can grip that wall, bend, and get dragged in."},
+    {"id": "brush", "text": "That's what these brushes are for. They don't clean your shoes."},
+    {"id": "nudge", "text": "Your foot feels the bristles first, so you pull it away."},
+    {"id": "stop", "text": "If something still gets stuck, a switch behind the wall can stop the steps."},
+    {"id": "loop", "text": "So stand in the middle, where it can't eat your shoes."}
+  ]
+}

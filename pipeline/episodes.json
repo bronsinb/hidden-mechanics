@@ -1120,5 +1120,27 @@
   "youtube_id": "_f6n8n3oaYU",
   "video_url": "https://youtube.com/shorts/_f6n8n3oaYU",
   "uploaded_at": "2027-01-01T03:57:22Z"
+ },
+ {
+  "n": 59,
+  "slug": "escalator_brushes",
+  "title": "This Escalator Is Eating a Boot. So Why Doesn't It Eat Your Shoes? 🥾 #shorts",
+  "topic": "Why escalators have side brushes: the steps move past a still wall with a tiny gap that can drag in soft rubber; bristles make you move your foot away; a switch behind the wall can stop the steps",
+  "category": "buildings & public places",
+  "date": "2027-01-01",
+  "video": "videos/hidden_mechanics_59_escalator_brushes.mp4",
+  "publish_at": "2027-01-03T18:00:00-05:00",
+  "sources": [
+   "https://elevatorworld.com/blog/the-true-purpose-of-escalator-brushes/",
+   "https://www.mentalfloss.com/culture/design/why-escalators-have-brushes-on-sides",
+   "https://www.cpsc.gov/Newsroom/News-Releases/2008/Know-the-Steps-to-Safety-When-Using-EscalatorsSome-shoes-more-likely-than-others-to-pose-risk",
+   "https://www.technicalsafetybc.ca/regulatory-resources/incident-investigations/entrapped-boot-down-escalator-injures-child",
+   "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/existing-escalator-clearance-between-the-skirt-and-the-step-ib-p-ev2002-001.pdf",
+   "https://patents.google.com/patent/US4669597"
+  ],
+  "format": "cartoon",
+  "voice_credits": 2.3,
+  "opening": "A scared red rubber boot is being pulled into the gap at the side of an escalator",
+  "status": "ready"
  }
 ]
